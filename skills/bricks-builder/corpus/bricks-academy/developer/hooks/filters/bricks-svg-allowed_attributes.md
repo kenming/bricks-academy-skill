@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-sv
 pageType: "article"
 section: "developer"
 category: "hooks"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 Filters the list of allowed SVG attributes during sanitization. This is used by the Bricks SVG sanitizer to ensure that uploaded or rendered SVGs do not contain malicious attributes.
 

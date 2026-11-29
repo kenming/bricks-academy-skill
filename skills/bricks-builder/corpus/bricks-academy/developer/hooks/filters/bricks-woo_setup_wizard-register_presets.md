@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-wo
 pageType: "article"
 section: "developer"
 category: "hooks"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 Filters Woo setup wizard presets before Bricks registers them. Use it to add or override one-click setup JSON presets.
 

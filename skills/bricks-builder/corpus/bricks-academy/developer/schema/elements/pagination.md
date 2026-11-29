@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/developer/schema/elements/paginat
 pageType: "article"
 section: "developer"
 category: "schema"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 import SchemaJson from '../../../../../components/SchemaJson.astro'
 
@@ -34,8 +34,12 @@ import SchemaJson from '../../../../../components/SchemaJson.astro'
 | `navigationBackgroundActive` | color | Background | `background` on `.bricks-pagination ul .page-numbers.current` |
 | `navigationBorderActive` | border | Border | `border` on `.bricks-pagination ul .page-numbers.current` |
 | `navigationTypographyActive` | typography | Typography | `font` on `.bricks-pagination ul .page-numbers.current` |
+| `prevText` | text | Previous text | — |
 | `prevIcon` | icon | Previous icon | — |
+| `nextText` | text | Next text | — |
 | `nextIcon` | icon | Next icon | — |
+| `firstText` | text | First page text | — |
+| `lastText` | text | Last page text | — |
 | `endSize` | number | End Size | — |
 | `midSize` | number | Mid Size | — |
 | `ajax` | checkbox | Enable AJAX | — |
@@ -64,6 +68,8 @@ Shared CSS controls available on all elements. Keys are prefixed with `_` and su
 | `_zIndex` | number | Z-index | `z-index` |
 | `_order` | number | _order | `order` |
 | `_display` | select | Display | `display`, `align-items` |
+| `_columns` | text | Columns | `columns` |
+| `_columnGap` | number | Column gap | `column-gap` |
 | `_visibility` | select | Visibility | `visibility` |
 | `_overflow` | text | Overflow | `overflow` |
 | `_opacity` | number | Opacity | `opacity` |

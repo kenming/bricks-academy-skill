@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/features/media-browser.md
 pageType: "article"
 section: "builder"
 category: "features"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 The **Media Browser**, introduced in Bricks 2.4, adds media selection and management to the [Builder Browser](/builder/features/builder-browser/). It works with attachments in the WordPress Media Library, so files uploaded or edited in either interface remain available in both.
 
@@ -29,6 +29,8 @@ The Media Browser can also open as a picker when you choose or change a file in 
 
 Image Gallery opens in multi-select mode. Image, Video, Audio, SVG, and File controls select one attachment at a time. Existing control values are preselected when you reopen the picker.
 
+To confirm a selection in the Bricks picker, click **Insert** or press the default `CMD / CTRL + ENTER`. In Bricks 2.5, you can change this combination under **Manage → Keyboard shortcuts**. It applies to picker selection, not standalone media management. See [Keyboard Shortcuts](/builder/interface/keyboard-shortcuts/).
+
 ### Choose the media picker
 
 Go to **Bricks > Settings > Builder > Media > Media picker** and choose:
@@ -43,6 +45,26 @@ This setting changes the interface, not where the files are stored. Both options
 Use the sidebar to switch between all media, images, video, audio, Trash, and Media Health. If a compatible media-folder integration is active, folders also appear in the sidebar.
 
 The layout control provides grid, masonry, and list views. Media defaults to 50 results per page. Open the settings popover to change the number of results from 1 to 100 and choose whether attachment details open beside the results or in an overlay.
+
+### Adjust thumbnails and visible details
+
+Open the **More** menu above the results to adjust the Media view. **Thumbnail size** and **Thumbnail fit** are available since Bricks 2.4.6:
+
+- **Thumbnail size**: Choose **Small**, **Medium**, or **Large** in grid view. The default is **Medium**.
+- **Thumbnail fit**: Choose **Cropped** to fill each grid thumbnail or **Fitted** to see the whole image without cropping. The default is **Cropped**. This changes the Browser preview, not the attachment or its frontend display.
+- **Image dimensions** (since Bricks 2.5): Show each image's width and height in the result metadata. This is off by default and is available across grid, masonry, and list views.
+
+These preferences are remembered in your browser for the current user. Thumbnail size and fit apply only to grid view.
+
+![Media Browser grid showing complete portrait and landscape images, with Thumbnail size set to Medium, Thumbnail fit set to Fitted, and Image dimensions enabled in More.](imgs/media-thumbnail-settings-a32f048c4a.webp)
+
+<div className="screenshot screenshot--control-panel">
+
+![More menu with Medium thumbnail size, Fitted thumbnail fit, and Image dimensions enabled.](imgs/media-thumbnail-menu-detail-922a041844.webp)
+
+</div>
+
+### Search and filter results
 
 Search checks the attachment ID, file name, title, caption, description, and alternative text.
 
@@ -64,6 +86,12 @@ Width and height filters appear for compatible image and video types. The missin
 
 Click the upload icon in the Media Browser to open the upload workspace.
 
+### Drop images directly onto a control
+
+Since Bricks 2.5, you can drop a local image onto an **Image** selector or its preview to upload and select it without opening the Media Browser. Dropping onto an existing image replaces that control's selection; it does not replace the original Media Library attachment.
+
+This requires WordPress upload permission and a control that is not using dynamic data. WordPress file-type and upload-size restrictions still apply.
+
 ### Upload local files
 
 Drop files into the workspace or click **Browse files**. You can stage and upload multiple files in one batch.
@@ -72,23 +100,45 @@ Before a local file is uploaded, you can change its file name without changing t
 
 Existing attachments cannot be renamed from this workflow. Changing an existing file name could break stored URLs and references.
 
+### Drop images onto an Image Gallery
+
+Since Bricks 2.5, for an **Image Gallery** control, drop one or more images to append them to the selected gallery. Hold **Shift** while dropping to replace the entire selection. A replacement is applied only when every file in the batch uploads successfully. If one fails, the current gallery selection stays unchanged; retry the failed uploads from the error message.
+
+This requires WordPress upload permission and a control that is not using dynamic data. WordPress file-type and upload-size restrictions still apply.
+
+<div className="screenshot screenshot--control-panel">
+
+![Image Gallery control during a file drag, showing Add images and Hold Shift to replace.](imgs/gallery-drop-panel-37c4e6ebca.webp)
+
+</div>
+
 ### Import files from URLs
 
 Select **From URL**, then enter one public HTTP or HTTPS file URL per line. Bricks downloads the files into the WordPress Media Library. WordPress upload permissions, allowed file types, and upload-size limits still apply.
+
+### Upload destinations
+
+Open the destination folder before adding files or URLs to the upload queue. Each queued file keeps the folder selected when it was added, even if you browse to another folder before uploading or retry a failed upload.
+
+From Bricks 2.4.4, both local uploads and URL imports support folders from custom media-folder providers as well as HappyFiles.
+
+For custom providers, **No folder assignment** means Bricks has not requested a destination folder. The provider's default upload behavior applies, so the file may still be assigned to a folder. HappyFiles shows **Uncategorized** when no folder is selected.
+
+A provider can also exclude an individual folder from automatic upload assignment, for example a virtual grouping called Collections. Uploads queued there show **No folder assignment** and follow the provider's defaults. This does not prevent uploads into its child folders.
 
 ### Edit uploaded files
 
 After an upload completes, you can edit its title, alternative text, caption, and description. Changes to an individual attachment save after you leave the edited field. Select several completed uploads to apply metadata changes in bulk.
 
-For a completed upload, choose **View in library** to find the attachment even if the current folder or filters would hide it. **Remove from list** only clears the upload workspace entry; the attachment stays in the Media Library. When a HappyFiles folder assignment cannot be confirmed, use **Retry folder assignment** on that upload instead of uploading the file again.
+For a completed upload, choose **View in library** to find the attachment even if the current folder or filters would hide it. **Remove from list** only clears the upload workspace entry; the attachment stays in the Media Library.
+
+When an intended folder assignment cannot be confirmed, use **Retry folder assignment** on that upload. This retries the assignment on the existing attachment without uploading another copy. From Bricks 2.4.4, this also works with custom media-folder providers.
 
 Completed uploads also offer **Move** when a compatible folder integration is available, plus **Trash** or **Delete permanently** according to the site's Media Trash setting. These actions change the Media Library attachment and require the relevant attachment permissions. A successful Trash or Delete action removes the entry from the upload list.
 
 When Media Health is enabled, images can also be marked **Decorative** during upload. This clears their alternative text and excludes them from the missing-alt check.
 
 If you started the upload from a media control, compatible files can be inserted directly into that control. An uploaded file that does not match the control remains in the Media Library but cannot be inserted into that control.
-
-When uploading while viewing a supported media folder, new files are assigned to that folder.
 
 ![](imgs/media-browser-upload-screen-33a1c496dd.webp)
 

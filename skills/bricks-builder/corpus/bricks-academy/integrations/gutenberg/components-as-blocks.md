@@ -6,9 +6,9 @@ markdownUrl: "https://academy.bricksbuilder.io/integrations/gutenberg/components
 pageType: "article"
 section: "integrations"
 category: "gutenberg"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
-https://youtu.be/tgpjMcZaLNc
+https://youtu.be/HPpr1QLwgAk
 
 Most sites built with Bricks follow a simple pattern: you create your pages and templates in Bricks, and write your posts or other content in the block editor (Gutenberg).
 
@@ -34,8 +34,8 @@ Three options are available:
 - **Enable individual components manually**
   - Components must be enabled individually to appear in the block editor.
   - In the builder:
-    - Open the **Components panel**, hover over a component, click **Use in block editor**, then confirm.
-    - Or edit a component and toggle **Use in block editor → Enabled** from the component settings header.
+    - Open the **Components panel**, hover over a component, click **Use in block editor**, confirm, then save in the builder.
+    - Or edit a component, toggle **Use in block editor → Enabled** from the component settings header, and save.
   - A filter in the Components panel lets you view only components enabled for the block editor.
 - **Enable all components automatically**
   - All Bricks components are instantly available in the block editor.
@@ -80,8 +80,17 @@ All property types are supported:
 - Image gallery
 - Link
 - Query loop *(Query editor (PHP), External APIs, and Query manager are not supported at this time)*
+- Repeater *(since Bricks 2.5)*
 
 Each block instance can have unique property values, while the component design remains consistent.
+
+[Component slots](/builder/features/components/#slots) are not supported in component blocks. The block editor offers no way to add elements to a slot, so a slot stays empty in the editor and on the frontend.
+
+### Repeater rows
+
+Since Bricks 2.5, connected [Repeater properties](/builder/features/components/#repeater-properties) let editors manage structured lists in the Block settings sidebar. Open an item to edit its fields. Use **Add item**, **Duplicate**, **Delete**, and the up/down controls to manage the list. Nested repeaters expose their own items inside the parent row.
+
+Deleting all rows leaves an empty list for that block instance. Use **Reset** to return to the main component's default rows.
 
 ## Centralized design updates
 

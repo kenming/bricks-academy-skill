@@ -26,6 +26,19 @@
     "note": "external embeds preserved as links"
   },
   {
+    "doc_id": "new:builder/dynamic-content/global-filters-filter-manager",
+    "title": "Global Filters & Filter Manager",
+    "source_url": "https://academy.bricksbuilder.io/builder/dynamic-content/global-filters-filter-manager/",
+    "local_path": "corpus/bricks-academy/builder/dynamic-content/global-filters-filter-manager.md",
+    "section": "builder",
+    "subsection": "builder/dynamic-content",
+    "doc_kind": "guide",
+    "asset_count": 3,
+    "external_embed_count": 0,
+    "status": "ok",
+    "note": ""
+  },
+  {
     "doc_id": "new:builder/dynamic-content/global-queries-query-manager",
     "title": "Global Queries & Query Manager",
     "source_url": "https://academy.bricksbuilder.io/builder/dynamic-content/global-queries-query-manager/",
@@ -59,7 +72,7 @@
     "section": "builder",
     "subsection": "builder/dynamic-content",
     "doc_kind": "guide",
-    "asset_count": 22,
+    "asset_count": 28,
     "external_embed_count": 1,
     "status": "ok",
     "note": "external embeds preserved as links"
@@ -73,7 +86,7 @@
     "subsection": "builder/dynamic-content",
     "doc_kind": "guide",
     "asset_count": 34,
-    "external_embed_count": 1,
+    "external_embed_count": 2,
     "status": "ok",
     "note": "external embeds preserved as links"
   },
@@ -215,7 +228,7 @@
     "section": "builder",
     "subsection": "builder/elements",
     "doc_kind": "element",
-    "asset_count": 0,
+    "asset_count": 3,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -228,7 +241,20 @@
     "section": "builder",
     "subsection": "builder/elements",
     "doc_kind": "element",
-    "asset_count": 0,
+    "asset_count": 1,
+    "external_embed_count": 0,
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "doc_id": "new:builder/elements/filter/filter-geolocation",
+    "title": "Filter Geolocation",
+    "source_url": "https://academy.bricksbuilder.io/builder/elements/filter/filter-geolocation/",
+    "local_path": "corpus/bricks-academy/builder/elements/filter/filter-geolocation.md",
+    "section": "builder",
+    "subsection": "builder/elements",
+    "doc_kind": "element",
+    "asset_count": 2,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -280,7 +306,7 @@
     "section": "builder",
     "subsection": "builder/elements",
     "doc_kind": "element",
-    "asset_count": 0,
+    "asset_count": 1,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -449,10 +475,10 @@
     "section": "builder",
     "subsection": "builder/elements",
     "doc_kind": "element",
-    "asset_count": 14,
-    "external_embed_count": 0,
+    "asset_count": 18,
+    "external_embed_count": 1,
     "status": "ok",
-    "note": ""
+    "note": "external embeds preserved as links"
   },
   {
     "doc_id": "new:builder/elements/general/html",
@@ -514,7 +540,7 @@
     "section": "builder",
     "subsection": "builder/elements",
     "doc_kind": "element",
-    "asset_count": 0,
+    "asset_count": 7,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -527,7 +553,7 @@
     "section": "builder",
     "subsection": "builder/elements",
     "doc_kind": "element",
-    "asset_count": 14,
+    "asset_count": 16,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -553,10 +579,10 @@
     "section": "builder",
     "subsection": "builder/elements",
     "doc_kind": "element",
-    "asset_count": 0,
-    "external_embed_count": 0,
+    "asset_count": 2,
+    "external_embed_count": 1,
     "status": "ok",
-    "note": ""
+    "note": "external embeds preserved as links"
   },
   {
     "doc_id": "new:builder/elements/general/pie-chart",
@@ -631,7 +657,7 @@
     "section": "builder",
     "subsection": "builder/elements",
     "doc_kind": "element",
-    "asset_count": 0,
+    "asset_count": 3,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -871,6 +897,19 @@
     "note": ""
   },
   {
+    "doc_id": "new:builder/elements/media/lottie",
+    "title": "Lottie",
+    "source_url": "https://academy.bricksbuilder.io/builder/elements/media/lottie/",
+    "local_path": "corpus/bricks-academy/builder/elements/media/lottie.md",
+    "section": "builder",
+    "subsection": "builder/elements",
+    "doc_kind": "element",
+    "asset_count": 2,
+    "external_embed_count": 0,
+    "status": "ok",
+    "note": ""
+  },
+  {
     "doc_id": "new:builder/elements/media/slider-nested",
     "title": "Slider (nestable)",
     "source_url": "https://academy.bricksbuilder.io/builder/elements/media/slider-nested/",
@@ -878,7 +917,7 @@
     "section": "builder",
     "subsection": "builder/elements",
     "doc_kind": "element",
-    "asset_count": 0,
+    "asset_count": 3,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -1164,7 +1203,7 @@
     "section": "builder",
     "subsection": "builder/elements",
     "doc_kind": "element",
-    "asset_count": 3,
+    "asset_count": 4,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -1412,9 +1451,9 @@
     "subsection": "builder/elements",
     "doc_kind": "element",
     "asset_count": 3,
-    "external_embed_count": 0,
+    "external_embed_count": 1,
     "status": "ok",
-    "note": ""
+    "note": "external embeds preserved as links"
   },
   {
     "doc_id": "new:builder/elements/woocommerce/account-page",
@@ -1620,9 +1659,9 @@
     "subsection": "builder/elements",
     "doc_kind": "element",
     "asset_count": 6,
-    "external_embed_count": 0,
+    "external_embed_count": 2,
     "status": "ok",
-    "note": ""
+    "note": "external embeds preserved as links"
   },
   {
     "doc_id": "new:builder/elements/woocommerce/dynamic-fragment",
@@ -1633,9 +1672,9 @@
     "subsection": "builder/elements",
     "doc_kind": "element",
     "asset_count": 2,
-    "external_embed_count": 0,
+    "external_embed_count": 1,
     "status": "ok",
-    "note": ""
+    "note": "external embeds preserved as links"
   },
   {
     "doc_id": "new:builder/elements/woocommerce/mini-cart",
@@ -1645,7 +1684,7 @@
     "section": "builder",
     "subsection": "builder/elements",
     "doc_kind": "element",
-    "asset_count": 0,
+    "asset_count": 2,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -1775,7 +1814,7 @@
     "section": "builder",
     "subsection": "builder/elements",
     "doc_kind": "element",
-    "asset_count": 0,
+    "asset_count": 1,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -1801,7 +1840,7 @@
     "section": "builder",
     "subsection": "builder/elements",
     "doc_kind": "element",
-    "asset_count": 0,
+    "asset_count": 2,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -1958,9 +1997,9 @@
     "subsection": "builder/features",
     "doc_kind": "guide",
     "asset_count": 4,
-    "external_embed_count": 0,
+    "external_embed_count": 1,
     "status": "ok",
-    "note": ""
+    "note": "external embeds preserved as links"
   },
   {
     "doc_id": "new:builder/features/components",
@@ -1970,8 +2009,8 @@
     "section": "builder",
     "subsection": "builder/features",
     "doc_kind": "guide",
-    "asset_count": 30,
-    "external_embed_count": 1,
+    "asset_count": 45,
+    "external_embed_count": 3,
     "status": "ok",
     "note": "external embeds preserved as links"
   },
@@ -2048,10 +2087,10 @@
     "section": "builder",
     "subsection": "builder/features",
     "doc_kind": "guide",
-    "asset_count": 8,
-    "external_embed_count": 0,
+    "asset_count": 11,
+    "external_embed_count": 1,
     "status": "ok",
-    "note": ""
+    "note": "external embeds preserved as links"
   },
   {
     "doc_id": "new:builder/features/global-import-export",
@@ -2061,7 +2100,7 @@
     "section": "builder",
     "subsection": "builder/features",
     "doc_kind": "guide",
-    "asset_count": 4,
+    "asset_count": 5,
     "external_embed_count": 1,
     "status": "ok",
     "note": "external embeds preserved as links"
@@ -2100,7 +2139,20 @@
     "section": "builder",
     "subsection": "builder/features",
     "doc_kind": "guide",
-    "asset_count": 24,
+    "asset_count": 26,
+    "external_embed_count": 1,
+    "status": "ok",
+    "note": "external embeds preserved as links"
+  },
+  {
+    "doc_id": "new:builder/features/lazy-loading",
+    "title": "Lazy Loading",
+    "source_url": "https://academy.bricksbuilder.io/builder/features/lazy-loading/",
+    "local_path": "corpus/bricks-academy/builder/features/lazy-loading.md",
+    "section": "builder",
+    "subsection": "builder/features",
+    "doc_kind": "guide",
+    "asset_count": 2,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -2114,9 +2166,9 @@
     "subsection": "builder/features",
     "doc_kind": "guide",
     "asset_count": 1,
-    "external_embed_count": 0,
+    "external_embed_count": 1,
     "status": "ok",
-    "note": ""
+    "note": "external embeds preserved as links"
   },
   {
     "doc_id": "new:builder/features/media-browser",
@@ -2126,7 +2178,7 @@
     "section": "builder",
     "subsection": "builder/features",
     "doc_kind": "guide",
-    "asset_count": 6,
+    "asset_count": 9,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -2139,7 +2191,7 @@
     "section": "builder",
     "subsection": "builder/features",
     "doc_kind": "guide",
-    "asset_count": 13,
+    "asset_count": 15,
     "external_embed_count": 1,
     "status": "ok",
     "note": "external embeds preserved as links"
@@ -2166,9 +2218,9 @@
     "subsection": "builder/features",
     "doc_kind": "guide",
     "asset_count": 9,
-    "external_embed_count": 0,
+    "external_embed_count": 1,
     "status": "ok",
-    "note": ""
+    "note": "external embeds preserved as links"
   },
   {
     "doc_id": "new:builder/features/popup-builder",
@@ -2179,9 +2231,9 @@
     "subsection": "builder/features",
     "doc_kind": "guide",
     "asset_count": 15,
-    "external_embed_count": 0,
+    "external_embed_count": 1,
     "status": "ok",
-    "note": ""
+    "note": "external embeds preserved as links"
   },
   {
     "doc_id": "new:builder/features/remote-components",
@@ -2282,7 +2334,7 @@
     "section": "builder",
     "subsection": "builder/features",
     "doc_kind": "guide",
-    "asset_count": 2,
+    "asset_count": 3,
     "external_embed_count": 1,
     "status": "ok",
     "note": "external embeds preserved as links"
@@ -2295,7 +2347,7 @@
     "section": "builder",
     "subsection": "builder/features",
     "doc_kind": "guide",
-    "asset_count": 2,
+    "asset_count": 3,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -2322,9 +2374,9 @@
     "subsection": "builder/features",
     "doc_kind": "guide",
     "asset_count": 8,
-    "external_embed_count": 0,
+    "external_embed_count": 1,
     "status": "ok",
-    "note": ""
+    "note": "external embeds preserved as links"
   },
   {
     "doc_id": "new:builder/features/wireframe-templates",
@@ -2347,10 +2399,10 @@
     "section": "builder",
     "subsection": "builder/interface",
     "doc_kind": "guide",
-    "asset_count": 6,
-    "external_embed_count": 0,
+    "asset_count": 8,
+    "external_embed_count": 1,
     "status": "ok",
-    "note": ""
+    "note": "external embeds preserved as links"
   },
   {
     "doc_id": "new:builder/interface/builder-interface-customiser-profiles",
@@ -2360,7 +2412,7 @@
     "section": "builder",
     "subsection": "builder/interface",
     "doc_kind": "guide",
-    "asset_count": 8,
+    "asset_count": 9,
     "external_embed_count": 1,
     "status": "ok",
     "note": "external embeds preserved as links"
@@ -2386,10 +2438,10 @@
     "section": "builder",
     "subsection": "builder/interface",
     "doc_kind": "guide",
-    "asset_count": 5,
-    "external_embed_count": 0,
+    "asset_count": 7,
+    "external_embed_count": 1,
     "status": "ok",
-    "note": ""
+    "note": "external embeds preserved as links"
   },
   {
     "doc_id": "new:builder/interface/context-menu",
@@ -2403,6 +2455,19 @@
     "external_embed_count": 1,
     "status": "ok",
     "note": "external embeds preserved as links"
+  },
+  {
+    "doc_id": "new:builder/interface/drafts",
+    "title": "Drafts",
+    "source_url": "https://academy.bricksbuilder.io/builder/interface/drafts/",
+    "local_path": "corpus/bricks-academy/builder/interface/drafts.md",
+    "section": "builder",
+    "subsection": "builder/interface",
+    "doc_kind": "guide",
+    "asset_count": 3,
+    "external_embed_count": 0,
+    "status": "ok",
+    "note": ""
   },
   {
     "doc_id": "new:builder/interface/editing-elements",
@@ -2425,7 +2490,33 @@
     "section": "builder",
     "subsection": "builder/interface",
     "doc_kind": "guide",
-    "asset_count": 4,
+    "asset_count": 5,
+    "external_embed_count": 0,
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "doc_id": "new:builder/interface/explore-alternatives",
+    "title": "Explore Alternatives and Compare",
+    "source_url": "https://academy.bricksbuilder.io/builder/interface/explore-alternatives/",
+    "local_path": "corpus/bricks-academy/builder/interface/explore-alternatives.md",
+    "section": "builder",
+    "subsection": "builder/interface",
+    "doc_kind": "guide",
+    "asset_count": 3,
+    "external_embed_count": 0,
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "doc_id": "new:builder/interface/global-data-history",
+    "title": "Global Data Revisions",
+    "source_url": "https://academy.bricksbuilder.io/builder/interface/global-data-history/",
+    "local_path": "corpus/bricks-academy/builder/interface/global-data-history.md",
+    "section": "builder",
+    "subsection": "builder/interface",
+    "doc_kind": "guide",
+    "asset_count": 6,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -2438,7 +2529,7 @@
     "section": "builder",
     "subsection": "builder/interface",
     "doc_kind": "guide",
-    "asset_count": 0,
+    "asset_count": 4,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -2464,7 +2555,20 @@
     "section": "builder",
     "subsection": "builder/interface",
     "doc_kind": "guide",
-    "asset_count": 12,
+    "asset_count": 14,
+    "external_embed_count": 0,
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "doc_id": "new:builder/interface/review-links",
+    "title": "Review Links",
+    "source_url": "https://academy.bricksbuilder.io/builder/interface/review-links/",
+    "local_path": "corpus/bricks-academy/builder/interface/review-links.md",
+    "section": "builder",
+    "subsection": "builder/interface",
+    "doc_kind": "guide",
+    "asset_count": 2,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -2490,7 +2594,46 @@
     "section": "builder",
     "subsection": "builder/interface",
     "doc_kind": "guide",
-    "asset_count": 0,
+    "asset_count": 1,
+    "external_embed_count": 0,
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "doc_id": "new:builder/interface/site-versions",
+    "title": "Site Versions",
+    "source_url": "https://academy.bricksbuilder.io/builder/interface/site-versions/",
+    "local_path": "corpus/bricks-academy/builder/interface/site-versions.md",
+    "section": "builder",
+    "subsection": "builder/interface",
+    "doc_kind": "guide",
+    "asset_count": 3,
+    "external_embed_count": 0,
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "doc_id": "new:builder/interface/structure-panel-search",
+    "title": "Structure Panel Search and Filters",
+    "source_url": "https://academy.bricksbuilder.io/builder/interface/structure-panel-search/",
+    "local_path": "corpus/bricks-academy/builder/interface/structure-panel-search.md",
+    "section": "builder",
+    "subsection": "builder/interface",
+    "doc_kind": "guide",
+    "asset_count": 3,
+    "external_embed_count": 0,
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "doc_id": "new:builder/interface/undo-redo-history",
+    "title": "Undo, Redo & History",
+    "source_url": "https://academy.bricksbuilder.io/builder/interface/undo-redo-history/",
+    "local_path": "corpus/bricks-academy/builder/interface/undo-redo-history.md",
+    "section": "builder",
+    "subsection": "builder/interface",
+    "doc_kind": "guide",
+    "asset_count": 2,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -2587,6 +2730,19 @@
     "note": ""
   },
   {
+    "doc_id": "new:builder/styling/build-a-design-system",
+    "title": "Build a Design System in Bricks",
+    "source_url": "https://academy.bricksbuilder.io/builder/styling/build-a-design-system/",
+    "local_path": "corpus/bricks-academy/builder/styling/build-a-design-system.md",
+    "section": "builder",
+    "subsection": "builder/styling",
+    "doc_kind": "guide",
+    "asset_count": 0,
+    "external_embed_count": 1,
+    "status": "ok",
+    "note": "external embeds preserved as links"
+  },
+  {
     "doc_id": "new:builder/styling/cascade-layer",
     "title": "Cascade layer",
     "source_url": "https://academy.bricksbuilder.io/builder/styling/cascade-layer/",
@@ -2607,10 +2763,10 @@
     "section": "builder",
     "subsection": "builder/styling",
     "doc_kind": "guide",
-    "asset_count": 9,
-    "external_embed_count": 0,
+    "asset_count": 10,
+    "external_embed_count": 1,
     "status": "ok",
-    "note": ""
+    "note": "external embeds preserved as links"
   },
   {
     "doc_id": "new:builder/styling/css-grid-layout",
@@ -2639,6 +2795,19 @@
     "note": "external embeds preserved as links"
   },
   {
+    "doc_id": "new:builder/styling/fluid-spacing",
+    "title": "Fluid Spacing",
+    "source_url": "https://academy.bricksbuilder.io/builder/styling/fluid-spacing/",
+    "local_path": "corpus/bricks-academy/builder/styling/fluid-spacing.md",
+    "section": "builder",
+    "subsection": "builder/styling",
+    "doc_kind": "guide",
+    "asset_count": 3,
+    "external_embed_count": 1,
+    "status": "ok",
+    "note": "external embeds preserved as links"
+  },
+  {
     "doc_id": "new:builder/styling/fluid-typography",
     "title": "Fluid Typography",
     "source_url": "https://academy.bricksbuilder.io/builder/styling/fluid-typography/",
@@ -2647,9 +2816,9 @@
     "subsection": "builder/styling",
     "doc_kind": "guide",
     "asset_count": 3,
-    "external_embed_count": 0,
+    "external_embed_count": 1,
     "status": "ok",
-    "note": ""
+    "note": "external embeds preserved as links"
   },
   {
     "doc_id": "new:builder/styling/font-manager",
@@ -2659,7 +2828,20 @@
     "section": "builder",
     "subsection": "builder/styling",
     "doc_kind": "guide",
-    "asset_count": 3,
+    "asset_count": 4,
+    "external_embed_count": 1,
+    "status": "ok",
+    "note": "external embeds preserved as links"
+  },
+  {
+    "doc_id": "new:builder/styling/generate-classes",
+    "title": "Generate Classes",
+    "source_url": "https://academy.bricksbuilder.io/builder/styling/generate-classes/",
+    "local_path": "corpus/bricks-academy/builder/styling/generate-classes.md",
+    "section": "builder",
+    "subsection": "builder/styling",
+    "doc_kind": "guide",
+    "asset_count": 1,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -2685,7 +2867,7 @@
     "section": "builder",
     "subsection": "builder/styling",
     "doc_kind": "guide",
-    "asset_count": 8,
+    "asset_count": 9,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -2698,7 +2880,7 @@
     "section": "builder",
     "subsection": "builder/styling",
     "doc_kind": "guide",
-    "asset_count": 1,
+    "asset_count": 3,
     "external_embed_count": 1,
     "status": "ok",
     "note": "external embeds preserved as links"
@@ -2711,10 +2893,10 @@
     "section": "builder",
     "subsection": "builder/styling",
     "doc_kind": "guide",
-    "asset_count": 9,
-    "external_embed_count": 0,
+    "asset_count": 10,
+    "external_embed_count": 1,
     "status": "ok",
-    "note": ""
+    "note": "external embeds preserved as links"
   },
   {
     "doc_id": "new:builder/styling/gradients-overlays",
@@ -2724,7 +2906,7 @@
     "section": "builder",
     "subsection": "builder/styling",
     "doc_kind": "guide",
-    "asset_count": 0,
+    "asset_count": 2,
     "external_embed_count": 1,
     "status": "ok",
     "note": "external embeds preserved as links"
@@ -2750,7 +2932,7 @@
     "section": "builder",
     "subsection": "builder/styling",
     "doc_kind": "guide",
-    "asset_count": 11,
+    "asset_count": 12,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -2815,7 +2997,7 @@
     "section": "builder",
     "subsection": "builder/styling",
     "doc_kind": "guide",
-    "asset_count": 1,
+    "asset_count": 3,
     "external_embed_count": 1,
     "status": "ok",
     "note": "external embeds preserved as links"
@@ -3049,7 +3231,7 @@
     "section": "developer",
     "subsection": "developer/controls",
     "doc_kind": "control",
-    "asset_count": 0,
+    "asset_count": 1,
     "external_embed_count": 0,
     "status": "ok",
     "note": ""
@@ -3887,6 +4069,19 @@
     "note": ""
   },
   {
+    "doc_id": "new:developer/hooks/actions/bricks-query_filters-reindex",
+    "title": "Action: bricks/query_filters/reindex",
+    "source_url": "https://academy.bricksbuilder.io/developer/hooks/actions/bricks-query_filters-reindex/",
+    "local_path": "corpus/bricks-academy/developer/hooks/actions/bricks-query_filters-reindex.md",
+    "section": "developer",
+    "subsection": "developer/hooks",
+    "doc_kind": "hook",
+    "asset_count": 0,
+    "external_embed_count": 0,
+    "status": "ok",
+    "note": ""
+  },
+  {
     "doc_id": "new:developer/hooks/actions/bricks-render_popup_content-start",
     "title": "Action: bricks/render_popup_content/start",
     "source_url": "https://academy.bricksbuilder.io/developer/hooks/actions/bricks-render_popup_content-start/",
@@ -4411,6 +4606,19 @@
     "title": "Filter: bricks/database/get_all_templates_cache_key",
     "source_url": "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-database-get_all_templates_cache_key/",
     "local_path": "corpus/bricks-academy/developer/hooks/filters/bricks-database-get_all_templates_cache_key.md",
+    "section": "developer",
+    "subsection": "developer/hooks",
+    "doc_kind": "hook",
+    "asset_count": 0,
+    "external_embed_count": 0,
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "doc_id": "new:developer/hooks/filters/bricks-drafts-keep_days",
+    "title": "Filter: bricks/drafts/keep_days",
+    "source_url": "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-drafts-keep_days/",
+    "local_path": "corpus/bricks-academy/developer/hooks/filters/bricks-drafts-keep_days.md",
     "section": "developer",
     "subsection": "developer/hooks",
     "doc_kind": "hook",
@@ -5096,6 +5304,32 @@
     "note": ""
   },
   {
+    "doc_id": "new:developer/hooks/filters/bricks-global_history-keep_days",
+    "title": "Filter: bricks/global_history/keep_days",
+    "source_url": "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-global_history-keep_days/",
+    "local_path": "corpus/bricks-academy/developer/hooks/filters/bricks-global_history-keep_days.md",
+    "section": "developer",
+    "subsection": "developer/hooks",
+    "doc_kind": "hook",
+    "asset_count": 0,
+    "external_embed_count": 0,
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "doc_id": "new:developer/hooks/filters/bricks-global_history-keep_latest",
+    "title": "Filter: bricks/global_history/keep_latest",
+    "source_url": "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-global_history-keep_latest/",
+    "local_path": "corpus/bricks-academy/developer/hooks/filters/bricks-global_history-keep_latest.md",
+    "section": "developer",
+    "subsection": "developer/hooks",
+    "doc_kind": "hook",
+    "asset_count": 0,
+    "external_embed_count": 0,
+    "status": "ok",
+    "note": ""
+  },
+  {
     "doc_id": "new:developer/hooks/filters/bricks-handle_no_results_children_elements",
     "title": "Filter: bricks/handle_no_results_children_elements",
     "source_url": "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-handle_no_results_children_elements/",
@@ -5512,6 +5746,19 @@
     "note": ""
   },
   {
+    "doc_id": "new:developer/hooks/filters/bricks-query_filters-default_value",
+    "title": "Filter: bricks/query_filters/default_value",
+    "source_url": "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-query_filters-default_value/",
+    "local_path": "corpus/bricks-academy/developer/hooks/filters/bricks-query_filters-default_value.md",
+    "section": "developer",
+    "subsection": "developer/hooks",
+    "doc_kind": "hook",
+    "asset_count": 0,
+    "external_embed_count": 0,
+    "status": "ok",
+    "note": ""
+  },
+  {
     "doc_id": "new:developer/hooks/filters/bricks-query_filters-element_data",
     "title": "Filter: bricks/query_filters/element_data",
     "source_url": "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-query_filters-element_data/",
@@ -5776,6 +6023,19 @@
     "title": "Filter: bricks/rtl_languages",
     "source_url": "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-rtl_languages/",
     "local_path": "corpus/bricks-academy/developer/hooks/filters/bricks-rtl_languages.md",
+    "section": "developer",
+    "subsection": "developer/hooks",
+    "doc_kind": "hook",
+    "asset_count": 0,
+    "external_embed_count": 0,
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "doc_id": "new:developer/hooks/filters/bricks-section_template-run_on_hook",
+    "title": "Filter: bricks/section_template/run_on_hook",
+    "source_url": "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-section_template-run_on_hook/",
+    "local_path": "corpus/bricks-academy/developer/hooks/filters/bricks-section_template-run_on_hook.md",
     "section": "developer",
     "subsection": "developer/hooks",
     "doc_kind": "hook",
@@ -6114,6 +6374,32 @@
     "title": "Filter: bricks/woocommerce/products_orderby_options",
     "source_url": "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-woocommerce-products_orderby_options/",
     "local_path": "corpus/bricks-academy/developer/hooks/filters/bricks-woocommerce-products_orderby_options.md",
+    "section": "developer",
+    "subsection": "developer/hooks",
+    "doc_kind": "hook",
+    "asset_count": 0,
+    "external_embed_count": 0,
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "doc_id": "new:developer/hooks/filters/bricks-woocommerce-shipping_options-primary_label",
+    "title": "Filter: bricks/woocommerce/shipping_options/primary_label",
+    "source_url": "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-woocommerce-shipping_options-primary_label/",
+    "local_path": "corpus/bricks-academy/developer/hooks/filters/bricks-woocommerce-shipping_options-primary_label.md",
+    "section": "developer",
+    "subsection": "developer/hooks",
+    "doc_kind": "hook",
+    "asset_count": 0,
+    "external_embed_count": 0,
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "doc_id": "new:developer/hooks/filters/bricks-woocommerce-shipping_options-secondary_label",
+    "title": "Filter: bricks/woocommerce/shipping_options/secondary_label",
+    "source_url": "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-woocommerce-shipping_options-secondary_label/",
+    "local_path": "corpus/bricks-academy/developer/hooks/filters/bricks-woocommerce-shipping_options-secondary_label.md",
     "section": "developer",
     "subsection": "developer/hooks",
     "doc_kind": "hook",
@@ -7358,6 +7644,19 @@
     "note": ""
   },
   {
+    "doc_id": "new:developer/schema/controls/filter-definition-manager",
+    "title": "Filter Definition Manager Control Schema",
+    "source_url": "https://academy.bricksbuilder.io/developer/schema/controls/filter-definition-manager/",
+    "local_path": "corpus/bricks-academy/developer/schema/controls/filter-definition-manager.md",
+    "section": "developer",
+    "subsection": "developer/schema",
+    "doc_kind": "schema",
+    "asset_count": 0,
+    "external_embed_count": 0,
+    "status": "ok",
+    "note": ""
+  },
+  {
     "doc_id": "new:developer/schema/controls/filters",
     "title": "Filters Control Schema",
     "source_url": "https://academy.bricksbuilder.io/developer/schema/controls/filters/",
@@ -7956,6 +8255,19 @@
     "note": ""
   },
   {
+    "doc_id": "new:developer/schema/elements/filter-geolocation",
+    "title": "Filter - Geolocation Schema",
+    "source_url": "https://academy.bricksbuilder.io/developer/schema/elements/filter-geolocation/",
+    "local_path": "corpus/bricks-academy/developer/schema/elements/filter-geolocation.md",
+    "section": "developer",
+    "subsection": "developer/schema",
+    "doc_kind": "schema",
+    "asset_count": 0,
+    "external_embed_count": 0,
+    "status": "ok",
+    "note": ""
+  },
+  {
     "doc_id": "new:developer/schema/elements/filter-radio",
     "title": "Filter - Radio Schema",
     "source_url": "https://academy.bricksbuilder.io/developer/schema/elements/filter-radio/",
@@ -8155,6 +8467,19 @@
     "title": "Logo Schema",
     "source_url": "https://academy.bricksbuilder.io/developer/schema/elements/logo/",
     "local_path": "corpus/bricks-academy/developer/schema/elements/logo.md",
+    "section": "developer",
+    "subsection": "developer/schema",
+    "doc_kind": "schema",
+    "asset_count": 0,
+    "external_embed_count": 0,
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "doc_id": "new:developer/schema/elements/lottie",
+    "title": "Lottie Schema",
+    "source_url": "https://academy.bricksbuilder.io/developer/schema/elements/lottie/",
+    "local_path": "corpus/bricks-academy/developer/schema/elements/lottie.md",
     "section": "developer",
     "subsection": "developer/schema",
     "doc_kind": "schema",
@@ -10473,9 +10798,9 @@
     "subsection": "integrations/woocommerce",
     "doc_kind": "integration",
     "asset_count": 5,
-    "external_embed_count": 0,
+    "external_embed_count": 1,
     "status": "ok",
-    "note": ""
+    "note": "external embeds preserved as links"
   },
   {
     "doc_id": "new:integrations/woocommerce/cart",
@@ -10486,9 +10811,9 @@
     "subsection": "integrations/woocommerce",
     "doc_kind": "integration",
     "asset_count": 11,
-    "external_embed_count": 0,
+    "external_embed_count": 1,
     "status": "ok",
-    "note": ""
+    "note": "external embeds preserved as links"
   },
   {
     "doc_id": "new:integrations/woocommerce/checkout",
@@ -10512,9 +10837,9 @@
     "subsection": "integrations/woocommerce",
     "doc_kind": "integration",
     "asset_count": 7,
-    "external_embed_count": 0,
+    "external_embed_count": 1,
     "status": "ok",
-    "note": ""
+    "note": "external embeds preserved as links"
   },
   {
     "doc_id": "new:integrations/woocommerce/creating-dynamic-woocommerce-archive-pages",
@@ -10577,9 +10902,9 @@
     "subsection": "integrations/woocommerce",
     "doc_kind": "integration",
     "asset_count": 4,
-    "external_embed_count": 0,
+    "external_embed_count": 1,
     "status": "ok",
-    "note": ""
+    "note": "external embeds preserved as links"
   },
   {
     "doc_id": "new:integrations/woocommerce/product-archive-woocommerce",

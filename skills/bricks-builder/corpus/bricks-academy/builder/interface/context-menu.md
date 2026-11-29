@@ -6,17 +6,17 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/interface/context-menu.md
 pageType: "article"
 section: "builder"
 category: "interface"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 The Bricks context menu gives you quick access to actions for the selected element. It is especially useful for copying, pasting, duplicating, deleting, hiding, wrapping, converting, and saving reusable layout pieces.
 
 To open it, right-click an element on the canvas or in the Structure panel.
 
-https://youtu.be/WGVpLuzuKuE
+https://youtu.be/7HpRF6jRSlc
 
 ## How the context menu selects an element
 
-Right-clicking an element makes that element active and opens the Element panel. If you right-click the same element again while the Bricks menu is already open, Bricks lets the browser show the normal operating system context menu instead.
+Right-clicking an element makes that element active and opens the Element panel.
 
 The Bricks context menu is hidden in Preview mode. It also does not open from the Elements library panel, because that panel is for inserting new elements, not editing existing ones.
 
@@ -43,8 +43,8 @@ If an action is missing, it is usually because the current selection, permission
 | Duplicate | Clones the active element. | Hidden for active Component roots and unavailable for elements marked as not cloneable. |
 | Delete | Deletes the active element. In bulk mode, deletes the selected elements. | Hidden for active Component roots and unavailable for elements marked as not deletable. |
 | Hide element | Toggles hide settings for builder, frontend, or both. | Requires access to element hide. |
-| Insert | Inserts a new layout element near the selected element. | Available when the selected context can accept insertion. |
-| Wrap | Wraps the selected element or selected sibling elements in Section, Container, Block, or Div where allowed. | In bulk mode, selected elements must share the same parent. |
+| Insert | Inserts a Container, Block, or Div inside the selected layout element. Hold Cmd/Ctrl to switch to **Insert after**. | Available for nestable elements. |
+| Wrap | Wraps the selected element or selected sibling elements in the configured wrapper type (Block by default). Use the adjacent icons to choose another type. Section is offered only for top-level elements. | In bulk mode, selected elements must share the same parent. |
 | Unwrap | Removes a selected nestable wrapper and moves its children up to the wrapper's parent. | Requires a nestable element with children. |
 | Convert | Converts Section, Container, Block, and Div layout elements to another layout type where allowed. | Only applies to layout elements. |
 | Save as Component | Opens the Components workflow for the selected element. | Hidden in bulk mode, while editing Components, or for Component/legacy Global Element selections. Shown but disabled for Template and Filter elements. |
@@ -110,11 +110,11 @@ The context menu can create or reshape layout structure without dragging from th
 
 ### Insert
 
-Insert adds a new layout element such as Container, Block, or Div near the current selection. The default insert type can be controlled by builder settings.
+Insert adds a Container, Block, or Div inside the selected layout element, as its last child. The default insert type can be controlled by builder settings. Hold Cmd (macOS) or Ctrl (Windows) while the menu is open and the action changes to **Insert after**, which adds the new element after the selection instead.
 
 ### Wrap
 
-Wrap places the selected element, or selected sibling elements, inside a new wrapper. Available wrapper types include Section, Container, Block, and Div where the current hierarchy allows them.
+Wrap places the selected element, or selected sibling elements, inside a new wrapper. Clicking **Wrap** uses the wrapper type selected in builder settings (Block by default). Use the icons next to it to choose another wrapper type. Section is only offered when the selected elements sit at the top level of the page.
 
 Use wrap when you already built content but need an additional layout layer.
 
@@ -162,7 +162,6 @@ Review [Builder Access](/builder/interface/builder-access/) when a user reports 
 ## Troubleshooting
 
 - **The Bricks context menu does not open:** Make sure you are not in Preview mode and that you are right-clicking an existing canvas or Structure element.
-- **The normal browser menu opens:** If you right-click the same selected element a second time, Bricks allows the normal browser menu.
 - **Paste action is missing:** Copy the matching Bricks data first. The paste menu only shows actions that match the clipboard data.
 - **Copy/paste behaves differently in Safari:** Safari can be stricter about clipboard access, so perform copy and paste from direct user gestures.
 - **Save as Component is missing or disabled:** Check permissions and make sure you are not bulk editing, editing an active Component, selecting a Component or legacy Global Element, or selecting a Template or Filter element.

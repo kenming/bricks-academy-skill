@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/features/an-intro-to-temp
 pageType: "article"
 section: "builder"
 category: "features"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 Templates are reusable Bricks layouts that can render in specific parts of your site. They are different from ordinary pages because Bricks can choose them automatically for the current request: the site header, site footer, blog posts, archives, search results, error pages, popups, password gates, and WooCommerce routes.
 
@@ -19,7 +19,7 @@ A template can be a small reusable section, a global header or footer, or the fu
 
 Templates are also used by the Template Library, remote template sources, the Template element, popups, WooCommerce layouts, and password protection.
 
-https://www.youtube.com/watch?v=9v2TUaA-oFg
+https://www.youtube.com/watch?v=x0hHUXzk3wg
 
 ## The template mental model
 
@@ -177,6 +177,8 @@ Section templates can be injected at a WordPress action hook.
 When editing a Section template, add a condition and enter the action hook name under **Hook: Name**. You can also set **Hook: Priority**. Bricks evaluates the condition first, then renders the section when that hook runs.
 
 For example, a Section template with condition **Entire website** and hook name `bricks_before_header` renders at that hook across the site.
+
+Since Bricks 2.5, developers can add custom PHP checks, such as requiring a custom field value, with the [`bricks/section_template/run_on_hook`](/developer/hooks/filters/bricks-section_template-run_on_hook/) filter.
 
 
 

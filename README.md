@@ -48,11 +48,11 @@ The Academy corpus and index are generated synchronization products. Development
 
 ## Current Academy snapshot
 
-- `824` synchronized documentation pages
-- `632` downloaded local images
-- `51` external embeds preserved as links
+- `849` synchronized documentation pages
+- `758` downloaded local images
+- `79` external embeds preserved as links
 
-These numbers change as the official documentation evolves.
+These numbers change as the official documentation evolves. This snapshot includes Bricks 2.5 documentation; the maintenance source audit uses Bricks 2.4.6. Check the active version before using newer features.
 
 ## Versioning and compatibility
 

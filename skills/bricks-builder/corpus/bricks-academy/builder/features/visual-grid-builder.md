@@ -6,8 +6,11 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/features/visual-grid-buil
 pageType: "article"
 section: "builder"
 category: "features"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
+https://youtu.be/V-YTXvwg6Fc
+
+
 The new **Visual Grid Builder **allows you to visually design and manage your grid layouts. The feature is available for any element with the `display` control set to `grid`, and allows you to:
 
 - **Adjust grid size**: Modify the number of columns and rows to fit your design needs.
@@ -104,3 +107,9 @@ Sizes aure automatically calculated from your main element settings. For instanc
 ![](imgs/CleanShot-2025-04-04-at-22.31.58@2x-12651d1018.png)
 
 You can also view the index of each element, and if an element is part of a query loop, its specific index within the loop will be displayed, starting at 0.
+
+## When columns or rows cannot be reduced {#grid-reduction}
+
+Since Bricks 2.5, the Visual Grid Builder shows a notice when an item’s placement prevents reducing the number of columns or rows. Items causing the issue are highlighted in orange when identified.
+
+Move or resize those items to fit within the desired grid, then reduce the count again.

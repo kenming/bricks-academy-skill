@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/developer/schema/elements/map-lea
 pageType: "article"
 section: "developer"
 category: "schema"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 import SchemaJson from '../../../../../components/SchemaJson.astro'
 
@@ -25,11 +25,27 @@ import SchemaJson from '../../../../../components/SchemaJson.astro'
 |---|---|---|---|
 | `layers` | repeater | Name | — |
 | `markers` | repeater | Coordinates | — |
+| `infoBoxTemplateId` | select | Info Box | — |
+| `syncQuery` | query-list | syncQuery | — |
+| `mapNoResultsText` | text | Text | — |
+| `mapNoResultsTypography` | typography | No results typography | `font` on `.brx-map-no-results` |
+| `mapNoResultsPosition` | select | No results position | — |
+| `mapUpdatingText` | text | Loading message | — |
+| `mapUpdatingPosition` | select | Loading message position | — |
+| `scrollActiveItemIntoView` | checkbox | Scroll active item into view | — |
+| `scrollActiveItemBehavior` | select | Scroll behavior | — |
+| `scrollActiveItemPosition` | select | Scroll position | — |
+| `markerCluster` | checkbox | Cluster | — |
+| `markerClusterBgColor` | color | Cluster | `fill` on `.brx-map-cluster` |
+| `markerClusterTextColor` | color | Cluster | `fill` on `.brx-map-cluster text` |
+| `markerType` | select | Type | — |
 | `markerIcon` | image | Icon | — |
 | `markerIconHeight` | number | Icon | — |
 | `markerIconWidth` | number | Icon | — |
 | `height` | number | Height | `height` |
 | `center` | text | Map center | — |
+| `disableInitialFitBounds` | checkbox | Disable initial fit map | — |
+| `fitMapOnMarkersChange` | checkbox | Fit map on markers change | — |
 | `zoom` | number | Zoom level | — |
 | `minZoom` | number | Zoom level | — |
 | `maxZoom` | number | Zoom level | — |
@@ -41,7 +57,7 @@ import SchemaJson from '../../../../../components/SchemaJson.astro'
 | `zoomControl` | checkbox | Zoom Control | — |
 | `attributionControl` | checkbox | Attribution Control | — |
 | `closePopupOnClick` | checkbox | Close popup on click | — |
-| `dragging` | checkbox | Dragging | — |
+| `dragging` | select | Dragging | — |
 | `trackResize` | checkbox | Track resize | — |
 
 ## Inherited CSS controls
@@ -68,6 +84,8 @@ Shared CSS controls available on all elements. Keys are prefixed with `_` and su
 | `_zIndex` | number | Z-index | `z-index` |
 | `_order` | number | _order | `order` |
 | `_display` | select | Display | `display`, `align-items` |
+| `_columns` | text | Columns | `columns` |
+| `_columnGap` | number | Column gap | `column-gap` |
 | `_visibility` | select | Visibility | `visibility` |
 | `_overflow` | text | Overflow | `overflow` |
 | `_opacity` | number | Opacity | `opacity` |

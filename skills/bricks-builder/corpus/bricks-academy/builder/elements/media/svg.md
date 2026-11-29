@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/elements/media/svg.md"
 pageType: "article"
 section: "builder"
 category: "elements"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 The SVG element displays SVG graphics from files, dynamic data, custom code, or icon sets.
 
@@ -35,6 +35,30 @@ The SVG element displays SVG graphics from files, dynamic data, custom code, or 
 - **Fill** (color) - Fill color for SVG shapes (excludes elements with `fill="none"`).
 
 - **Link** (link) - Make the SVG clickable by adding a link.
+
+## Label a linked SVG
+
+To give a linked SVG a link label without custom code:
+
+1. Add an SVG element, set **Source** to **File**, and select your SVG file.
+2. Open **Link**, select **Custom URL**, and enter your homepage URL.
+3. In the Link control's **aria-label** field, enter `Site home`.
+
+Bricks adds `aria-label="Site home"` to the surrounding `<a>` element.
+
+[Custom attributes](/builder/features/custom-attributes/) added under **Style > Attributes** apply to the `<svg>` element, including when it has a link. Use **Link > aria-label** to set the label directly on the link.
+
+For example, if you also add a custom attribute named `data-icon` with the value `home`, the relevant HTML is:
+
+```html
+<a href="/" class="bricks-link-wrapper" aria-label="Site home">
+  <svg data-icon="home" viewBox="0 0 24 24">
+    <!-- SVG shapes -->
+  </svg>
+</a>
+```
+
+This example uses `/` as the homepage URL and omits generated SVG IDs and classes.
 
 :::tip[Developer reference]
 See the [SVG Schema](/developer/schema/elements/svg/) for the full JSON schema of this element's settings and controls.

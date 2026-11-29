@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/developer/schema/elements/common/
 pageType: "article"
 section: "developer"
 category: "schema"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 import SchemaJson from '../../../../../../components/SchemaJson.astro'
 
@@ -52,11 +52,13 @@ This reads as: show the element if (user is logged in AND is an administrator) O
 
 **General**
 - `browser`
+- `cookie`
 - `current_url`
 - `date`
 - `datetime`
 - `dynamic_data`
 - `featured_image`
+- `inner_content`
 - `operating_system`
 - `referer`
 - `time`

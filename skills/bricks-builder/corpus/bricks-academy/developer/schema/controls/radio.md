@@ -1,12 +1,12 @@
 ---
 title: "Radio Control Schema"
-description: "Unknown control type: radio"
+description: "Selected option key"
 canonical: "https://academy.bricksbuilder.io/developer/schema/controls/radio/"
 markdownUrl: "https://academy.bricksbuilder.io/developer/schema/controls/radio.md"
 pageType: "article"
 section: "developer"
 category: "schema"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 import SchemaJson from '../../../../../components/SchemaJson.astro'
 

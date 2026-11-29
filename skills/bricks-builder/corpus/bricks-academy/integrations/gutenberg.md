@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/integrations/gutenberg.md"
 pageType: "article"
 section: "integrations"
 category: "gutenberg"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 If you've created your pages with Gutenberg you can continue editing them with Bricks without having to start all over again. Bricks will convert your Gutenberg blocks into Bricks elements.
 
@@ -31,6 +31,16 @@ To enable this functionality go to **Bricks > Settings > General > Block editor*
 By default, your WordPress-generated data won’t change when editing with Bricks. If you want to save your Bricks generated data as Block editor data as well go to **Bricks > Settings > General > Block editor** and select **Save Bricks data as Block editor data**.
 
 From now on whenever you edit and save in Bricks, your content will be saved as WordPress content, too. So your WordPress and Bricks data are in sync.
+
+## Use the Bricks lightbox with Gutenberg images
+
+Since Bricks 2.5, you can keep writing content in Gutenberg and use the Bricks lightbox for images displayed through a **Post Content** element.
+
+Link the images in your Gutenberg Image or Gallery blocks to **Media file**. In Bricks, select the **Post Content** element, use the **WordPress** data source, and enable **Lightbox** in its **Content** tab. The setting is off by default.
+
+Each Gallery block forms a separate lightbox group with navigation between its images. Standalone Image blocks open individually. Images must link to their full-size Media Library file; custom links and unlinked images using WordPress's native **Expand on click** lightbox keep their existing behavior.
+
+The saved blocks stay unchanged. See [Post Content: Lightbox for Gutenberg images](/builder/elements/single/post-content/#lightbox-for-gutenberg-images) for setup and link requirements.
 
 ## Render content with Bricks or WordPress {#render-with-wordpress}
 

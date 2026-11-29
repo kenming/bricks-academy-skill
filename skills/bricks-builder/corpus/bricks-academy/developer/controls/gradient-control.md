@@ -6,11 +6,11 @@ markdownUrl: "https://academy.bricksbuilder.io/developer/controls/gradient-contr
 pageType: "article"
 section: "developer"
 category: "controls"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 The gradient control lets you define an unlimited number of gradients that you can apply to text, background, and as an overlay.
 
-You can set the CSS selector in the control, adjust the angle between 0 and 360°, and set a color stop for each color.
+For generated gradients, you can set the CSS selector, adjust the angle between 0 and 360°, and set a color stop for each color. Since Bricks 2.5, the **Custom** type accepts complete gradient values and CSS variable references. See [Custom gradients](/builder/styling/gradients-overlays/#custom-gradients) for the Builder workflow.
 
 ```php
 class Prefix_Element_Gradient extends \Bricks\Element {
@@ -34,7 +34,3 @@ class Prefix_Element_Gradient extends \Bricks\Element {
   }
 }
 ```
-
-:::note
-All sections, rows, columns, and elements already have a **CSS Gradient** control under the Style tab Gradient / Overlay group.
-:::

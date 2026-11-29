@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/integrations/woocommerce/element-
 pageType: "article"
 section: "integrations"
 category: "woocommerce"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 The Checkout Login element allows for a convenient login option directly on the checkout page, enabling returning customers to sign in before completing their purchase.
 
@@ -39,4 +39,4 @@ When the Bricks Checkout Login element is enabled, the native WooCommerce checko
 
 ![](imgs/element-location-example-0a76cc7e91.png)
 
-You can set the form to be toggle-able, hiding it by default and revealing it only when the toggle is clicked, for a cleaner layout.
+Enable **Toggleable form** to hide the form until its prompt is clicked. For the expanded icon and transition controls added in Bricks 2.5, see the [Checkout Login settings](/builder/elements/woocommerce/checkout-login/#settings).

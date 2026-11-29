@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/elements/layout/section.m
 pageType: "article"
 section: "builder"
 category: "elements"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 The Section element allows you to structure/divide your page into self-containing areas (think: one topic per section).
 
@@ -112,6 +112,12 @@ These controls can be accessed under the **Style** tab in the element settings.
 ## Theme Style: Element – Section
 
 You can change the section `width`, `min-width`, `max-width`, `margin`, and `padding` in your theme styles under the "Elements > Section" group.
+
+## Background lazy loading
+
+From Bricks 2.5, enable **Style > Background > Disable lazy load** to load this element's background images and videos without waiting for them to become visible. The checkbox is hidden when lazy loading is already disabled globally or for the page.
+
+See [Lazy Loading](/builder/features/lazy-loading/) for setup steps and how this differs from the Image and Logo elements' Loading controls.
 
 :::tip[Developer reference]
 See the [Section Schema](/developer/schema/elements/section/) for the full JSON schema of this element's settings and controls.

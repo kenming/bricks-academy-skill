@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/developer/controls/element-contro
 pageType: "article"
 section: "developer"
 category: "controls"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 Element controls allow the user to change the content and appearance of an element. You can define the controls of an element with the set_controls() method in your [element PHP class](/developer/elements/create-your-own-elements/).
 
@@ -53,7 +53,7 @@ The following control parameters are available for all control types. To dive de
 | type | string |  | Set the control type (see the list below for a list of all available control types). |
 | inline | bool | false | Set to true to show control label and input on the same line. |
 | small | bool | false | Set to true to show a control input of 60px width. By default inline label and input have equal widths of 50%. |
-| css | array |  | Array with CSS rule definitions. Each CSS rule is a separate array and requires a `property` and `selector` parameter. |
+| css | array |  | Array of CSS rules. Each rule sets a `property` and can specify a `selector` such as `.content` to target a descendant. Omit `selector` to use the element's [`$css_selector` default](/developer/elements/create-your-own-elements/#builder) or the root if that default is empty. Set `selector` to an empty string to target the root even when the element defines a default descendant selector. |
 | default | string/array |  | Default control value. Either a string or an array (depending on the control type, see control list below for specific control default) |
 | pasteStyles | bool | true | Set to true excludes setting from being pasted via the builders' custom right click "Paste Styles". Recommended for all controls that output HTML content instead of CSS. |
 | description | string |  | Optional description for controls that need additional explanation or link to a resource. |

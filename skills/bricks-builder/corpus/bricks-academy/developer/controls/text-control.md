@@ -6,13 +6,15 @@ markdownUrl: "https://academy.bricksbuilder.io/developer/controls/text-control.m
 pageType: "article"
 section: "developer"
 category: "controls"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 The text control displays a text input field. You can set the following parameters:
 
 - `spellcheck`: true/false. (Default: false)
 - `trigger`: 'keyup'/'enter'. (Default: keyup)
 - `inlineEditing`: Set to true to enable
+
+If the control accepts dynamic tags, resolve its value inside `render()` before output. See [Render dynamic text](/developer/elements/create-your-own-elements/#render-dynamic-text).
 
 ```php
 class Prefix_Element_Text extends \Bricks\Element {
@@ -31,11 +33,11 @@ class Prefix_Element_Text extends \Bricks\Element {
 
   // Render element HTML
   public function render() {
-    if ( isset( $this->settings['exampleText'] ) ) {
-      echo $this->settings['exampleText'];
-    } else {
-      esc_html_e( 'No text provided.', 'bricks' );
-    }
+    $text = isset( $this->settings['exampleText'] )
+      ? $this->render_dynamic_data( $this->settings['exampleText'] )
+      : __( 'No text provided.', 'bricks' );
+
+    echo '<div ' . $this->render_attributes( '_root' ) . '>' . esc_html( $text ) . '</div>';
   }
 }
 ```

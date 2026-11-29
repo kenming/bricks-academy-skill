@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-fr
 pageType: "article"
 section: "developer"
 category: "hooks"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 Filters the HTML output of a query loop iteration. This allows you to modify the content of each item rendered within a loop.
 

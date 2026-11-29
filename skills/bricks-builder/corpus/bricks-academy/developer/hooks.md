@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/developer/hooks.md"
 pageType: "hub"
 section: "developer"
 category: "hooks"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 import HooksMasterList from "../../../../components/HooksMasterList.astro";
 

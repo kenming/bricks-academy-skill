@@ -6,13 +6,13 @@ markdownUrl: "https://academy.bricksbuilder.io/developer/schema.md"
 pageType: "article"
 section: "developer"
 category: "schema"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 import SchemaDownload from '../../../../components/SchemaDownload.astro'
 
 This page explains how Bricks structures its data. Use it alongside the individual element and control schemas to understand or generate valid Bricks content. Each JSON file describes the exact shape of data Bricks reads and writes, so AI coding assistants, build tools, import/export scripts, and custom integrations can generate, validate, or transform Bricks content without the builder UI.
 
-**Schema version:** 2.4.2
+**Schema version:** 2.5-beta2
 
 <SchemaDownload />
 
@@ -413,7 +413,7 @@ section (Hero Section 06)
 
 ### [Elements](./elements/accordion/)
 
-Individual element schemas describing the settings, metadata, and value types for each element type. 182 element schemas available.
+Individual element schemas describing the settings, metadata, and value types for each element type. 184 element schemas available.
 
 #### [Common](./elements/common/element/)
 

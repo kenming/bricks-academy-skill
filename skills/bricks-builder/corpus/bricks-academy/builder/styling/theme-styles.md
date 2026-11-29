@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/styling/theme-styles.md"
 pageType: "article"
 section: "builder"
 category: "styling"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 Theme Styles are site-level style defaults in Bricks. Use them to define the baseline look for pages, templates, and elements: typography, links, colors, contextual spacing, buttons, forms, images, layout elements, popups, and other element defaults.
 
@@ -27,7 +27,7 @@ To create a Theme Style:
 5. Add conditions.
 6. Configure the style groups.
 
-https://youtu.be/UgoMtcacMus
+https://youtu.be/SgTBp34J3CQ
 
 ## The mental model
 
@@ -64,7 +64,7 @@ The specific button ID wins for that button because it is more specific and outp
 
 Open the **Conditions** control group to tell Bricks where on your site this Theme Style should be used.
 
-To apply a Theme Style to your entire website, open **Conditions**, click **Add Condition**, and select **Entire Website**.
+To apply a Theme Style to your entire website, open **Conditions**, click **Add Condition**, and select **Entire website**. When you create the first Theme Style on a site, Bricks adds the **Entire website** condition for you.
 
 You can set as many Theme Style conditions as you want.
 
@@ -151,6 +151,20 @@ Integrations can register additional Theme Style groups.
 :::note
 If a group does not appear, the related element or integration may not be registered in your installation.
 :::
+
+## WooCommerce form fields (since 2.5)
+
+With WooCommerce active, open **Style Manager > Theme Styles > WooCommerce: Form fields** to set shared defaults for checkout, cart, and account forms in both the classic and v2 workflows.
+
+The group includes field typography, padding, background, borders, placeholder and label styling, checkbox and radio indicators, and Select2 dropdown options. The option controls also cover the v2 Payment options and Shipping options elements; their indicators use the Radio settings.
+
+These are defaults. State, element, and global class settings can override them. Quantity inputs are excluded, and the group does not style the regular Bricks Form element. Floating labels retain their reserved space above the input text.
+
+![WooCommerce: Form fields Theme Styles with padding set to 14px vertically and 16px horizontally, a white background, and border controls.](imgs/woo-form-controls-f103ea8f66.webp)
+
+The shared defaults style the checkout fields on the frontend:
+
+![Checkout billing fields use the shared padding, white background, and light border.](imgs/woo-form-result-94eb338b13.webp)
 
 ## Stylesheet group
 

@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/elements/media/carousel.m
 pageType: "article"
 section: "builder"
 category: "elements"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 The Carousel element displays images or posts in a swipeable carousel with customizable navigation and effects, using the Swiper library.
 
@@ -73,6 +73,8 @@ The Carousel element displays images or posts in a swipeable carousel with custo
 - **Thumbnail size** (number with units) - Size of thumbnails. Default: 60px.
 
 - **Padding** (dimensions) - Lightbox padding in pixels.
+
+- **Lightbox: ID** (text, since 2.5) - Group this media Carousel's images with other Carousels, Image Galleries, or Image elements that use the same lightbox ID. Enable **Link to lightbox** first. Leave the ID empty to keep the Carousel's own lightbox group.
 
 ### Fields
 

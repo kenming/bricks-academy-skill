@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/integrations/woocommerce/woocomme
 pageType: "article"
 section: "integrations"
 category: "woocommerce"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 Bricks 2.4 adds WooCommerce-specific query loops and dynamic tags for advanced modular Cart, Checkout, and My Account layouts.
 
@@ -101,6 +101,8 @@ These tags can be used in cart, checkout, and cart-dependent fragments without b
 
 Some tags support `:value` to return a plain number instead of formatted WooCommerce HTML, such as `{woo_cart_shipping_total_amount:value}` and `{woo_free_shipping_progress:value}`.
 
+`{woo_free_shipping_min_amount}` and `{woo_free_shipping_remaining}` return the free shipping minimum and the amount still missing as prices. `{woo_free_shipping_progress}` returns the progress toward that minimum as a percentage from 0 to 100. The minimum comes from the WooCommerce Free shipping method of the shipping zone that matches the cart. See [Dynamic fragment](/builder/elements/woocommerce/dynamic-fragment/#free-shipping-progress).
+
 ## Coupon, fee, and tax tags
 
 | Query loop       | Tags                                                            |
@@ -179,6 +181,7 @@ General order tags:
 - `{woo_order_number}`
 - `{woo_order_date}`
 - `{woo_order_status}`
+- `{woo_order_failed_text}` - Failed-order message. See [Failed-order text](#failed-order-text) for filtering and preview behavior.
 - `{woo_order_total}`
 - `{woo_order_payment_title}`
 - `{woo_order_email}`
@@ -249,6 +252,16 @@ Use these inside `wooOrderCustomerNotes`:
 - `{woo_order_customer_note_date}`
 - `{woo_order_customer_note_comment}`
 
+### Failed-order text
+
+Use `{woo_order_failed_text}` for the payment failure message in a Checkout v2 **Thank you** state. On the frontend, it returns a message only for a current order with the **Failed** status. It returns no value for other statuses or when no order is available.
+
+The message uses WooCommerce's `woocommerce_thankyou_order_failed_text` filter, which receives the message and current `WC_Order`. Bricks sanitizes HTML with `wp_kses_post()` and restores the default localized message for non-string filter results.
+
+In the builder, a failed preview order shows the filtered message. Without a failed preview order, Bricks shows the default message without calling the filter.
+
+See [Failed-order messages](/integrations/woocommerce/checkout/#failed-order-messages) to update a saved Checkout v2 layout.
+
 ## Conditions
 
 Bricks 2.4 adds WooCommerce conditions for checkout and order-aware layouts:
@@ -314,3 +327,14 @@ document.body.addEventListener(
 ```
 
 For `bricks/woocommerce/cart-contents-changed`, `requestId` identifies the confirmed request. `sourceEvent` contains the AJAX endpoint name, such as `bricks_update_cart_item_quantity`, or `update_cart` for a cart-page request. The event does not include cart item data.
+
+### Coupon failure events
+
+Bricks' custom coupon handlers emit these WooCommerce events when the response contains an error notice. Listen with `jQuery(document.body).on()`:
+
+| Event | Bricks handler | Additional arguments |
+| --- | --- | --- |
+| `errored_coupon` | Cart Coupon with **Update cart via AJAX** enabled | Coupon code, raw returned notice HTML |
+| `errored_coupon_in_checkout` | Checkout Coupon | Coupon code, raw returned notice HTML |
+
+The existing `applied_coupon` and `applied_coupon_in_checkout` events also fire for error responses. They do not confirm that a coupon was accepted.

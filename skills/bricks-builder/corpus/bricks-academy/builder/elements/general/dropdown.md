@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/elements/general/dropdown
 pageType: "article"
 section: "builder"
 category: "elements"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 The **Dropdown** element is a **nestable** menu item: a toggle (link/text + optional icon button) with a **dropdown panel** (default inner structure is a **Div** with tag `ul` and class `brx-dropdown-content` containing links). Use it inside [Nav (Nestable)](/builder/elements/general/nav-nested/) or similar structures.
 
@@ -84,9 +84,15 @@ States matching `aria-current="page"` / `.aria-current`:
 
 - **Enable** (checkbox) — Full-width style mega panel (`brx-has-megamenu`); “covers entire available width” by default.
 
-- **CSS selector (Horizontal)** (text) — Optional: align width/horizontal position to another node.
+- **Width** (since Bricks 2.5) — Set the mega panel width directly, such as `900px`, `80%`, a CSS variable, or a `clamp()` value. Leave empty to use the full horizontal reference width. Percentages are measured against that reference.
+
+- **Alignment** (since Bricks 2.5) — Position a custom-width panel at the left, center, or right of the horizontal reference area. Default: Left.
+
+- **CSS selector (Horizontal)** (text) — Optional: choose the horizontal reference element. Leave empty to use the page body.
 
 - **CSS selector (Vertical)** (text) — Optional: vertical alignment reference.
+
+Width and alignment support responsive breakpoint values. See [Set a custom mega menu width](/builder/features/menu-builder/#mega-menu-width) for examples.
 
 ## Multilevel
 

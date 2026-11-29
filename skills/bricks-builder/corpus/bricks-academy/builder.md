@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/builder.md"
 pageType: "hub"
 section: "builder"
 category: ""
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 The Builder section covers the main Bricks workflow: configuring the builder, working inside the interface, styling layouts, connecting data, and using templates and advanced features in real projects.
 

@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/features/builder-browser.
 pageType: "article"
 section: "builder"
 category: "features"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 The **Builder Browser**, introduced in Bricks 2.4, is the folder popup in the builder toolbar. It brings templates, components, public post types, media, and builder managers into one browser-style popup.
 
@@ -18,10 +18,12 @@ https://www.youtube.com/watch?v=f9LH7xihkc0
 
 Click the folder icon in the builder toolbar.
 
-You can also use these keyboard shortcuts:
+The default keyboard shortcuts are:
 
 - `CMD / CTRL + SHIFT + .` toggles the Builder Browser.
 - `CMD / CTRL + SHIFT + L` opens the Browser directly on the Templates view when your user has template access.
+
+In Bricks 2.5, change these combinations under **Manage → Keyboard shortcuts**. See [Keyboard Shortcuts](/builder/interface/keyboard-shortcuts/). Number-key navigation between visible Browser sections remains a built-in interaction.
 
 The **Manage: Browser** action is also available from the [Command Palette](/builder/interface/command-palette/).
 
@@ -85,6 +87,7 @@ You can:
 - Switch between **My components** and configured remote sites under **Source**.
 - Search components.
 - Filter by category.
+- Show each component's element type and filter by it using the **Element type** dropdown (Bricks 2.5). Enable **Show element type** in the **More** menu first. See [Element types](/builder/features/components/#element-types) for details.
 - Filter by usage: all usage, used on current page, used elsewhere, or unused.
 - Switch between grid and list view.
 - Import component JSON or ZIP files.

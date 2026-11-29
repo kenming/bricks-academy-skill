@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/developer/schema/elements/map-con
 pageType: "article"
 section: "developer"
 category: "schema"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 import SchemaJson from '../../../../../components/SchemaJson.astro'
 
@@ -27,6 +27,11 @@ import SchemaJson from '../../../../../components/SchemaJson.astro'
 | `longitude` | text | Longitude | — |
 | `address` | text | Address | — |
 | `infoBoxTemplateId` | select | Info Box | — |
+| `markerAriaLabel` | text | Label | — |
+| `markerText` | text | markerText | — |
+| `markerTextActive` | text | markerTextActive | — |
+| `marker` | image | marker | — |
+| `markerActive` | image | markerActive | — |
 
 ## Inherited CSS controls
 
@@ -52,6 +57,8 @@ Shared CSS controls available on all elements. Keys are prefixed with `_` and su
 | `_zIndex` | number | Z-index | `z-index` |
 | `_order` | number | _order | `order` |
 | `_display` | select | Display | `display`, `align-items` |
+| `_columns` | text | Columns | `columns` |
+| `_columnGap` | number | Column gap | `column-gap` |
 | `_visibility` | select | Visibility | `visibility` |
 | `_overflow` | text | Overflow | `overflow` |
 | `_opacity` | number | Opacity | `opacity` |

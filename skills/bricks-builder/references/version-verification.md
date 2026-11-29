@@ -11,7 +11,7 @@ Run this workflow before asserting exact controls, hooks, internal APIs, storage
 
 If the version changes during the task, recheck every version-sensitive conclusion used by the implementation.
 
-Do not assume that the skill release, corpus snapshot, repository commit, or filesystem path implies a Bricks product version. Integrations and feature flags can also change registered elements, controls, queries, template types, and database tables.
+Do not assume that the skill release, corpus snapshot, repository commit, or filesystem path implies a Bricks product version. Academy snapshots may include prerelease documentation or schemas without explicit version labels. Check feature availability against the active version before using newer schemas, hooks, or workflows. Integrations and feature flags can also change registered elements, controls, queries, template types, and database tables.
 
 ## Typical source routing
 

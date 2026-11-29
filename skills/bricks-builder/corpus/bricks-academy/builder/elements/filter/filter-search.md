@@ -1,12 +1,12 @@
 ---
 title: "Filter search"
-description: "Provides a live AJAX search input for real-time content filtering. Searches through post content, titles, and custom fields without page refresh. Features."
+description: "Search query results without a page reload, configure initial search text, and choose AJAX or redirect behavior for Enter."
 canonical: "https://academy.bricksbuilder.io/builder/elements/filter/filter-search/"
 markdownUrl: "https://academy.bricksbuilder.io/builder/elements/filter/filter-search.md"
 pageType: "article"
 section: "builder"
 category: "elements"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 Provides a live AJAX search input for real-time content filtering. Searches through post content, titles, and custom fields without page refresh. Features debouncing, minimum character requirements, and optional clear functionality.
 
@@ -14,7 +14,7 @@ Provides a live AJAX search input for real-time content filtering. Searches thro
 
 ## Settings
 
-- **Target query** (query-list) - Select the query this filter should target. Only post queries are supported in this version.
+- **Target query** (query-list) - Select the Posts, Terms, or Users query this filter should target.
 - **URL parameter** (text) - Define a unique, more readable URL parameter name for this filter.
 - **Apply on** (select) - Choose when to apply the filter. Options: Input (immediate), Submit (button click or Enter). Default: Input.
 - **Debounce (ms)** (number) - Delay before triggering search after typing stops. Default: 500ms.
@@ -44,6 +44,12 @@ Pressing Enter runs the configured action immediately, including when **Apply on
 For a search field that takes visitors to another results page, select a **Target query**, set **Enter action** to **Redirect to URL**, and enter the destination under **Redirect to**. Configure the destination's filters to recognize the same URL parameter names. Leave **Open in new tab** off to navigate in the current tab. An empty redirect URL falls back to an AJAX search.
 
 For an AJAX search that should close an Offcanvas after submission, enable **Trigger Filter Submit interactions** and use the [Filter Submit interaction triggers](/builder/features/interactions/#filter-submit-triggers). Ordinary typing does not trigger these submit interactions. The redirect action does not run them.
+
+## Default selection {#default-selection}
+
+Starting with **Bricks 2.5**, this filter can apply a selection before the first query runs. Use **Default value** to set initial search text. The field supports dynamic data and treats commas as part of the search text.
+
+The default applies even with **Apply on** set to **Submit**. Filter URL selections take precedence, and **Reset** clears the selection instead of restoring the default. A fresh visit or reload without filter parameters applies it again. See [default filter values](/builder/dynamic-content/query-filters/#default-values) for shared defaults, validation, and URL behavior.
 
 :::tip[Developer reference]
 See the [Filter - Search Schema](/developer/schema/elements/filter-search/) for the schema snapshot and Bricks 2.4 settings reference.

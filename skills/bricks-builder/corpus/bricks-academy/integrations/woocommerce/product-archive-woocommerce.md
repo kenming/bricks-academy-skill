@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/integrations/woocommerce/product-
 pageType: "article"
 section: "integrations"
 category: "woocommerce"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 :::note
 The template type "WooCommerce – Product Archive" is only visible if WooCommerce is installed & active.

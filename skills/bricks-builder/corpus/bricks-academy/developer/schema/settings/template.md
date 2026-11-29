@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/developer/schema/settings/templat
 pageType: "article"
 section: "developer"
 category: "schema"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 import SchemaJson from '../../../../../components/SchemaJson.astro'
 
@@ -16,6 +16,7 @@ import SchemaJson from '../../../../../components/SchemaJson.astro'
 
 | Key | Type | Label |
 |---|---|---|
+| `footerReveal` | checkbox | Reveal effect |
 | `headerPosition` | select | Header location |
 | `headerSticky` | checkbox | Sticky header |
 | `headerStickyOnScroll` | checkbox | Sticky on scroll |
@@ -69,6 +70,14 @@ import SchemaJson from '../../../../../components/SchemaJson.astro'
 | `popupShowAt` | select | popupShowAt |
 | `popupShowOn` | select | popupShowOn |
 | `popupZindex` | number | Z-index |
+| `searchCriteriaCustom` | checkbox | Custom search criteria |
+| `searchPostFields` | checkbox | Search post fields |
+| `searchPostMatchAnyWord` | checkbox | Match any word |
+| `searchPostMeta` | checkbox | Search post meta fields |
+| `searchPostMetaKeys` | repeater | Post meta keys |
+| `searchPostQuery` | repeater | Post fields |
+| `searchPostTaxonomies` | repeater | Taxonomies |
+| `searchPostTerms` | checkbox | Search post terms |
 | `templateConditions` | repeater | Archive type |
 | `templatePreviewAuthor` | select | Author |
 | `templatePreviewPostId` | select | Single |
@@ -77,3 +86,4 @@ import SchemaJson from '../../../../../components/SchemaJson.astro'
 | `templatePreviewTerm` | select | Term |
 | `templatePreviewType` | select | Content type |
 | `template_interactions` | repeater | Interactions |
+| `useWeightScore` | checkbox | Use weight score |

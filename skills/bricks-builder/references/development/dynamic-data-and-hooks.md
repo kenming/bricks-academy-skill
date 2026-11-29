@@ -26,4 +26,4 @@ For every Bricks hook:
 
 Do not treat internal actions/filters found in source as permanent public APIs. If no official contract exists, label the integration version-sensitive and provide a safe fallback.
 
-Avoid recursion when a callback invokes Dynamic Data rendering or another filtered Bricks pipeline.
+Avoid recursion when a callback invokes Dynamic Data rendering or another filtered Bricks pipeline. Internal provider and echo callback filters may participate in protecting submitted form values; do not bypass or globally override those protections.

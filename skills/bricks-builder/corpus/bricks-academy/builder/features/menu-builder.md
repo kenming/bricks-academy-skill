@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/features/menu-builder.md"
 pageType: "article"
 section: "builder"
 category: "features"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 Bricks 1.8 introduced a completely new, fully responsive, accessible, and highly customizable suite of elements to create nav menus/site navigations in Bricks.
 
@@ -36,7 +36,7 @@ Use the new Dropdown element to create fully accessible sub-menus. Which you can
 
 The little dropdown arrow next to the dropdown text/link lets you always toggle the Dropdown via the keyboard (on SPACE or ENTER press) for accessibility.
 
-A Dropdown can be turned into a fully-fledged nestable mega menu in one click. Covering the entire width of the viewport or adapting to the width and vertical position of any other element on your page.
+Enable **Mega menu** on a Dropdown to create a nestable mega panel. Use the available page width, set a custom width, or align it to another element on the page.
 
 You can even create multilevel mobile menus where only the active dropdown slides into the view.
 
@@ -48,7 +48,7 @@ The main purpose of this new, fully-accessible "hamburger" toggle icon/button is
 
 You can choose from various animation effects, and even set your own custom toggle icon.
 
-The Toggle automatically detects the Offcanvas or Nav (Nestable) context it is placed in. If you have multiple toggleable elements or want to trigger a specific one, simply enter its "CSS selector" into the control field.
+Without a "CSS selector", a Toggle opens the first Offcanvas on the page. Only when the page has no Offcanvas does it toggle the Nav (Nestable) it is placed in. So if a page has an Offcanvas (for example in the header template) and a Nav (Nestable) mobile menu, or several Offcanvas elements, enter the target's "CSS selector" in the Toggle.
 
 You can use it for so much more, though. As it provides settings to toggle any HTML attribute of any element on your page.
 
@@ -60,7 +60,7 @@ Being nestable, the new Offcanvas element lets you create unique mobile menus wi
 
 The Offcanvas comes with two effects: slide-in (default) & offset, and can be toggled (open/close) through the "Toggle" element. It's super simple as you can see in the [Offcanvas set up](#mobile-menu-offcanvas) section down below.
 
-Starting at Bricks 1.11, [the new "Toggle Offcanvas" interaction](/builder/features/interactions/#toggle-offcanvas), let's you toggle your Offcanvas from any element.
+Starting at Bricks 1.11, [the new "Toggle Offcanvas" interaction](/builder/features/interactions/#toggle-offcanvas), lets you toggle your Offcanvas from any element.
 
 ## Default menu structure {#menu-structure}
 
@@ -101,6 +101,29 @@ By default, the Dropdown Content covers the entire available (viewport) width li
 You can also define a "CSS selector" whose width & horizontal position the mega menu will adjust to. The following screenshot uses the element `id` of its outer Container:
 
 ![](imgs/bricks-1.8-dropdown-mega-menu-css-selector-02ee85630d.png)
+
+### Set a custom mega menu width {#mega-menu-width}
+
+Since Bricks 2.5, open the Dropdown's **Mega menu** group and set **Width** directly, for example to `900px`, `80%`, or `clamp(20rem, 80%, 60rem)`. You do not need an extra element just to define a width. These settings are also available in the **Nav Menu** element's **Mega menu** group.
+
+**Width** uses the horizontal reference area:
+
+- Leave **CSS selector (Horizontal)** empty to use the page body.
+- Enter a selector, such as `#site-header-container`, to use that element's width and horizontal position.
+- Percentage widths use the reference area's width. For example, `80%` of a 1000px reference area is 800px.
+- Leave **Width** empty to retain the reference area's full width.
+
+When a custom width is set, choose **Alignment > Left**, **Center**, or **Right** to place the panel within that reference area. The default is **Left**. Width and alignment can be adjusted at responsive breakpoints.
+
+For a centered panel occupying most of the page width, leave the horizontal selector empty, set **Width** to `80%`, and choose **Center**. Preview narrower screen widths as well. In a Nav (Nestable) mobile drawer, the panel returns to the drawer layout instead of retaining a fixed desktop width.
+
+<div className="screenshot screenshot--control-panel">
+
+![Dropdown Mega menu enabled with Width set to 80%, Alignment set to Center, and no horizontal reference selector.](imgs/mega-menu-panel-8a881767b1.webp)
+
+</div>
+
+![An open mega menu panel occupies 80% of the page width with equal space on its left and right.](imgs/mega-menu-result-8fd3789ce9.webp)
 
 The Dropdown "Content" is just a Div element. Allowing you to can create any mega menu layout:
 
@@ -202,7 +225,7 @@ Save your changes, and head to the front end. A click on the Toggle icon should 
 
 As the Offcanvas is a nestable element, you can add any layouts & elements inside of it.
 
-The Offcanvas comes prepopulated with a close Toggle. Clicking outside the Offcanvas (on the backdrop) also closes the Offcanvas.
+The Offcanvas comes prepopulated with a close Toggle. Clicking outside the Offcanvas (on the backdrop) or pressing Esc also closes it. For focus and keyboard behavior, see [Offcanvas](/builder/elements/general/offcanvas/#opening-closing-and-keyboard-focus).
 
 When editing the Offcanvas in the builder make sure to enable the "Keep open while styling" setting, so the Offcanvas does not disappear when you edit different elements.
 

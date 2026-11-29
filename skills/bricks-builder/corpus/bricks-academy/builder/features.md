@@ -6,13 +6,18 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/features.md"
 pageType: "hub"
 section: "builder"
 category: "features"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 Bricks features extend the core page-building workflow with reusable systems, interaction tooling, template workflows, and advanced frontend and content capabilities.
 
 ## Featured areas
 
+- [Drafts](/builder/interface/drafts/) and [Site Versions](/builder/interface/site-versions/) for pending changes, [Review Links](/builder/interface/review-links/), and [Explore and Compare](/builder/interface/explore-alternatives/)
+
+- [Lazy Loading](/builder/features/lazy-loading/) for background, image, page, and site-level loading controls
 - [Templates](/builder/templates/) for the main template workflow and related reference pages
+- [Global Data Revisions](/builder/interface/global-data-history/) for recovering recorded shared-item changes
+
 - [Components](/builder/features/components/) for reusable structures and nested component workflows
 - [Interactions](/builder/features/interactions/) for triggers, animations, and action-based behaviors
 - [Popup Builder](/builder/features/popup-builder/) for modal, slide-in, and notification-bar patterns

@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/getting-started/global-classes.md
 pageType: "article"
 section: "getting-started"
 category: "global-classes"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 https://youtu.be/M7i2efLTgD0
 
@@ -190,7 +190,7 @@ As your class library grows, organization matters.
 
 ### View all classes
 
-Press `Cmd/Ctrl + .` to open the **Style Manager** (or click the **Styles** icon in the toolbar). Navigate to the **Classes** tab.
+Use the default shortcut `Cmd/Ctrl + .` to open the **Style Manager** (or click the **Styles** icon in the toolbar). Navigate to the **Classes** tab.
 
 
 ![](imgs/style-manager-classes-96bfe73321.png)

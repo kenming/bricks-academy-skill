@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/developer/schema/elements/woocomm
 pageType: "article"
 section: "developer"
 category: "schema"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 import SchemaJson from '../../../../../components/SchemaJson.astro'
 
@@ -26,8 +26,11 @@ import SchemaJson from '../../../../../components/SchemaJson.astro'
 | `previewOrderId` | number | Preview order ID | — |
 | `orderInfoHide` | checkbox | Hide | `display` on `> p:first-child` |
 | `orderInfoTypography` | typography | Typography | `font` on `> p:first-child` |
+| `orderMarkMarginRight` | number | Margin right | `margin-right` on `mark:not(:last-of-type)` |
+| `orderMarkMargin` | dimensions | Margin | `margin` on `mark` |
 | `orderMarkPadding` | spacing | Padding | `padding` on `mark` |
 | `orderMarkBackgroundColor` | color | Background color | `background-color` on `mark` |
+| `orderMarkBorder` | border | Border | `border` on `mark` |
 | `orderMarkTypography` | typography | Typography | `font` on `mark` |
 | `notesTitleHide` | checkbox | Hide | `display` on `> h2` |
 | `orderDetailsTfootHeadingTypography` | typography | Typography | `typography` on `.woocommerce-order-details tfoot th` |
@@ -102,6 +105,7 @@ import SchemaJson from '../../../../../components/SchemaJson.astro'
 | `orderDetailsTfootBackgroundColor` | color | Background color | `background-color` on `.woocommerce-order-details tfoot` |
 | `orderDetailsTfootBorder` | border | Border | `border` on `.woocommerce-order-details tfoot` |
 | `orderDetailsTfootTypography` | typography | Typography | `font` on `.woocommerce-order-details tfoot` |
+| `orderDetailsTfootCellBorder` | border | Border | `border` on `.woocommerce-order-details tfoot tr > *` |
 | `orderAgainButtonMargin` | spacing | Margin | `margin` on `.order-again a.button` |
 | `orderAgainButtonPadding` | spacing | Padding | `padding` on `.order-again a.button` |
 | `orderAgainButtonBackgroundColor` | color | Background color | `background-color` on `.order-again a.button` |
@@ -151,6 +155,8 @@ Shared CSS controls available on all elements. Keys are prefixed with `_` and su
 | `_zIndex` | number | Z-index | `z-index` |
 | `_order` | number | _order | `order` |
 | `_display` | select | Display | `display`, `align-items` |
+| `_columns` | text | Columns | `columns` |
+| `_columnGap` | number | Column gap | `column-gap` |
 | `_visibility` | select | Visibility | `visibility` |
 | `_overflow` | text | Overflow | `overflow` |
 | `_opacity` | number | Opacity | `opacity` |

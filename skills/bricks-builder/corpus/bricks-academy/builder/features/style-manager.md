@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/features/style-manager.md
 pageType: "article"
 section: "builder"
 category: "features"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 The Style Manager is the central place in Bricks for managing design system primitives and reusable styling tools. It brings together theme styles, classes, variables, colors, scales, and imported CSS into a single interface inside the builder.
 
@@ -117,19 +117,23 @@ Typography scales are useful when you want:
 - Responsive sizing without manual breakpoints
 - Fewer arbitrary font-size decisions
 
-You can use t-shirt sizing, numeric steps, or custom names. Generated variables can be used directly or via utility classes.
+You can use t-shirt sizing, numeric steps, or custom names. Since Bricks 2.5, **Numeric (reverse)** generates descending names such as `--h6` through `--h1`. In automatic mode with ratios greater than 1, smaller numbers correspond to larger generated sizes. Generated variables can be used directly or via utility classes.
 
 Manual mode allows overriding calculated values when precise control is required.
 
+For all scale controls and how to use the variables in a theme style, see [Fluid Typography](/builder/styling/fluid-typography/).
+
 ## Spacing
 
-![](imgs/bricks-2.2-style-manager-spacing-scales-scaled-0f2dccad06.png)
+![Style Manager Spacing tab with a scale named Spacing: prefix space-, scale type T-shirt, baseline step m, minimum and maximum settings, and steps from space-2xs to space-4xl with their minimum and maximum values.](imgs/bricks-style-manager-spacing-scale-a52f8aa58f.webp)
 
 The Spacing tab generates fluid spacing values for margins, padding, and gaps using the same scale-based system as typography.
 
-This helps enforce consistent layout rhythm across pages.
+Each value is a CSS variable with a `clamp()` value that grows smoothly between small and large screens, so one variable can replace a padding value and its breakpoint overrides. Set the variables once in a theme style, for example on every section, to keep the spacing consistent across pages.
 
 You can generate utility classes such as `gap-m` or `p-l`, but only generate what you actually use.
+
+For creating a scale, adding steps and using the variables in a theme style, see [Fluid Spacing](/builder/styling/fluid-spacing/).
 
 ## Framework
 
@@ -184,7 +188,9 @@ The canvas preview shows the currently edited page and updates in real time as y
 
 You can switch between Style Manager tabs using number keys based on their position.
 
-You can also open and close the Style Manager popup using:
+The default shortcut to open or close Style Manager is:
 
 `CMD + .` (macOS)
 `CTRL + .` (Windows/Linux)
+
+In Bricks 2.5, change this combination under **Manage → Keyboard shortcuts**. Number-key tab navigation remains fixed. See [Keyboard Shortcuts](/builder/interface/keyboard-shortcuts/).

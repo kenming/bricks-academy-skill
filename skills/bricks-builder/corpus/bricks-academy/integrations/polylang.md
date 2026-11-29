@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/integrations/polylang.md"
 pageType: "article"
 section: "integrations"
 category: "polylang"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 Polylang is a WordPress plugin designed to simplify the creation of multilingual websites.
 

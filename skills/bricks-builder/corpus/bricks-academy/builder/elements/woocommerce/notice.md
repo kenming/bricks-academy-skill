@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/elements/woocommerce/noti
 pageType: "article"
 section: "builder"
 category: "elements"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 Displays WooCommerce system notices (success, info, and error messages).
 
@@ -22,3 +22,5 @@ Shop/archive templates and WooCommerce pages where the related data exists.
 
 - Keep notice styles highly readable so customers can quickly understand errors and confirmation messages.
 - Check all notice types (success, info, error) in real cart and checkout scenarios.
+
+Since Bricks 2.5, use a Notice element in a non-AJAX popup with the [Coupon error interaction](/builder/features/interactions/#coupon-error) to show the returned coupon error. Follow the [WooCommerce Notice setup](/integrations/woocommerce/woocommerce-notices/#woocommerce-notice-element) before placing the element.

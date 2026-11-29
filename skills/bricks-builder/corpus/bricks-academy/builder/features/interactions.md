@@ -6,9 +6,11 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/features/interactions.md"
 pageType: "article"
 section: "builder"
 category: "features"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 Interactions, available since Bricks 1.6, let you run an action when something happens on the front end. A simple interaction can show a hidden element on click. A more advanced interaction can listen for a query AJAX event, check browser storage, fetch an AJAX popup with the right post context, or call a custom JavaScript function.
+
+https://youtu.be/weFimInMJPE
 
 An interaction has three main parts:
 
@@ -58,10 +60,13 @@ Element triggers listen on the source element:
 - Mouse leave
 - Enter viewport
 - Leave viewport
+- [Copy successful / Copy failed](#copy-result-triggers) (since Bricks 2.5)
 - [Animation end](#animation-end)
 - [Query AJAX loader: Start / End](#query-ajax-loader)
 - [Filter Submit: Start / End](#filter-submit-triggers)
 - [Form Submit](#trigger-form-submit), [Form Success](#trigger-form-success), [Form Error](#trigger-form-error)
+
+**Hover** listens for the browser's `mouseover` event, which fires again each time the pointer moves onto a child element. **Mouse enter** fires once when the pointer enters the element. Use Mouse enter with Mouse leave when an interaction should run once per visit, such as showing and hiding a tooltip.
 
 Click interactions call `event.preventDefault()` by default. Since Bricks 2.0, you can enable **Disable: preventDefault** for a click interaction if the clicked element should keep its normal browser behavior, such as following a link.
 
@@ -134,11 +139,35 @@ When WooCommerce is active, Bricks adds WooCommerce interaction triggers:
 - Bricks cart contents changed
 - Cart updated
 - Coupon applied
+- Coupon error (since Bricks 2.5)
 - Coupon removed
 - Bricks dynamic fragments refreshed
 - Bricks checkout step changed
 
 The classic WooCommerce triggers listen for WooCommerce frontend jQuery events. **Bricks cart contents changed**, **Bricks dynamic fragments refreshed**, and **Bricks checkout step changed** listen for Bricks custom events and are available since Bricks 2.4.
+
+#### Coupon error {#coupon-error}
+
+Since Bricks 2.5, **Coupon error** runs when a coupon application fails on the cart or checkout. Use it to open a popup or run another interaction action. A successful application does not run this trigger.
+
+To display the returned error in a popup:
+
+First enable the [WooCommerce Notice element](/integrations/woocommerce/woocommerce-notices/#woocommerce-notice-element) under **Bricks > Settings > WooCommerce**. This replaces native WooCommerce notices, so follow that guide to place notices wherever your store needs them.
+
+1. Create a [popup](/builder/features/popup-builder/) containing a WooCommerce Notice element and a close button. Keep AJAX loading disabled for this popup.
+2. Set the popup's template conditions so it is available on the cart or checkout page.
+3. On an element rendered on that page, add an interaction with **Trigger: Coupon error**, **Action: Show element**, and **Target: Popup**. Select your popup.
+4. Save and test an invalid coupon on the frontend. For the Cart coupon element, enable its AJAX behavior.
+
+<div className="screenshot screenshot--control-panel">
+
+![Coupon error interaction configured with the Show element action, Popup target, and a selected popup.](imgs/woocommerce-coupon-error-interaction-4b24ee4584.webp)
+
+</div>
+
+The Notice element displays WooCommerce's returned message, such as an invalid or already-applied coupon. The trigger does not provide a text placeholder for inserting the error into an ordinary Text element, or separate triggers for individual failure reasons.
+
+Leave **Run only once** disabled if the popup should open after every failed attempt. Test a second failure after closing the popup to check both the message and reopening behavior.
 
 #### Bricks cart contents changed {#cart-contents-changed}
 
@@ -183,6 +212,8 @@ Available actions:
 - Show element
 - Hide element
 - Click element
+- [Set text](#set-text) (since Bricks 2.5)
+- [Copy to clipboard](#copy-to-clipboard) (since Bricks 2.5)
 - Set attribute
 - Remove attribute
 - Toggle attribute
@@ -191,6 +222,7 @@ Available actions:
 - Load more (Image Gallery)
 - [Start animation](#animation-start)
 - [Scroll to](#scroll-to)
+- [Slider playback](#slider-playback) (since Bricks 2.5)
 - [JavaScript (Function)](#javascript)
 - Open address (Map)
 - Close address (Map)
@@ -202,13 +234,17 @@ Available actions:
 
 Show and Hide can target regular elements or popup templates. For regular elements, Bricks changes the inline `display` style. For popups, Bricks calls the popup open/close logic.
 
+Show element removes an inline `display: none`. If the element is still hidden after that, for example by a class, Bricks sets `display: block`. A flex or grid element then loses its layout. In that case, toggle a class with **Toggle attribute** (key `class`) and set the hidden and visible states in that class instead.
+
 Set, Remove, and Toggle attribute work on the selected target. If the attribute key is `class`, Bricks adds, removes, or toggles class names via `classList`; otherwise it sets or removes the attribute itself.
 
 The **Click element** action calls `.click()` on each target element. This is useful when you want one UI control to trigger another existing control.
 
 The **Clear form** action clears inputs, textareas, selects, checkboxes, radios, and visible file results. Hidden inputs are not cleared. If the interaction is triggered by Form Submit, Form Success, or Form Error, Bricks clears the matching form. Otherwise, you can provide a target form selector; if no selector is provided, Bricks clears all forms on the page.
 
-Map actions are available since Bricks 2.0. Use **Open address (Map)** and **Close address (Map)** when working with Map/Info Box popups and address interactions.
+Map actions are available since Bricks 2.0. Use **Open address (Map)** and **Close address (Map)** when working with Map/Info Box popups and address interactions. Starting with **Bricks 2.5**, these actions also support [Map (Leaflet)](/builder/elements/general/map-leaflet/#info-boxes).
+
+To load more listing items and update their map markers, target the results loop containing [Map Connectors](/builder/elements/general/map-connector/) with **Load more (Query loop)**, then select that loop under the map's **Sync with query** setting.
 
 ## Targets {#targets}
 
@@ -222,6 +258,8 @@ For target fields that accept an element selector or ID, use the copy button bes
 
 Some actions do not use the standard target control because they have their own target field or no target at all. Examples include Load more, Browser storage, Toggle offcanvas, Map actions, and Clear form.
 
+A CSS selector matches every element on the page that fits it. Inside a query loop, an interaction on one card with the selector `.save-button` changes the button on every card. Use **Self** when the change belongs to the element that was clicked: each loop item then keeps its own state. On the front end, elements inside a query loop don't get their automatic `#brxe-` ID unless you set a CSS ID yourself, so a copied CSS ID matches nothing there. Target loop elements by class instead.
+
 When a popup interaction is inside a query loop, Bricks first tries to match the popup by both the selected popup template ID and the current loop item ID. If no loop-specific popup is found, it falls back to the popup template ID.
 
 ## Run only once {#run-only-once}
@@ -229,6 +267,79 @@ When a popup interaction is inside a query loop, Bricks first tries to match the
 Enable **Run only once** when the interaction should only run one time during the current page lifecycle. For normal element events, Bricks uses a one-time event listener. For document-level events such as form, AJAX, popup, filter, or WooCommerce events, Bricks tracks and removes the interaction after it runs.
 
 Run only once is page-local. It is not stored across page loads. Use [Browser storage actions](#browser-storage) and [interaction conditions](#conditions) if you need a persistent or session-based rule.
+
+## Action: Slider playback {#slider-playback}
+
+Since Bricks 2.5, **Slider playback** controls autoplay and auto scroll on a [Slider (nestable)](/builder/elements/media/slider-nested/). Set **Playback** to **Pause**, **Resume**, or **Toggle** (the default).
+
+For example, to pause a row of reviews from a separate button:
+
+1. Add a Button and set its **HTML tag** to `button`. Give it a label such as “Pause reviews”.
+2. Add an interaction with **Trigger → Click** and **Action → Slider playback**.
+3. Set **Playback** to **Pause**.
+4. Set **Target** to **CSS selector** and copy the slider's CSS selector into the field.
+
+<div className="screenshot screenshot--control-panel">
+
+![A Button interaction configured to pause the review slider using its CSS selector.](imgs/slider-playback-interaction-dcffed6716.webp)
+
+</div>
+
+Add a second button with **Playback → Resume** if visitors need a separate way to start movement again. **Toggle** switches between paused and playing. The interaction does not update a custom button's text; the slider's [native Playback control](/builder/elements/media/slider-nested/#playback-control) provides changing Pause/Play labels.
+
+Test on the frontend. Autoplay and auto scroll remain stationary in the Builder, and playback stays off for visitors who request reduced motion.
+
+## Action: Copy to clipboard {#copy-to-clipboard}
+
+:::note
+Copy to clipboard, Copy successful, Copy failed, and Set text are available since Bricks 2.5.
+:::
+
+Use **Copy to clipboard** to let visitors copy a coupon code, address, link, or other text. Add an interaction to a Button or another clickable element, set **Trigger** to **Click**, and choose **Copy to clipboard** as the action.
+
+The **Source** control has two options:
+
+| Source | What gets copied |
+| --- | --- |
+| **Custom text** (default) | The content of the **Text** field, including [dynamic data](/builder/dynamic-content/dynamic-data/). |
+| **Element text** | The text of the first element matching **Target selector**. Leave the selector empty to copy the text of the element that owns the interaction. |
+
+For example, enter `SAVE20` as Custom text to copy a coupon code. In a post query loop, enter `{post_url}` to copy the clicked item's URL. Dynamic copy text is resolved for each rendered query item, including when the interaction comes from a global class.
+
+Element text is read when the action runs. It includes descendant text, but not HTML tags. It does not read an input's current value or a link's `href`; use Custom text with dynamic data to copy a URL that differs from the link label.
+
+**Target selector** searches the whole page and uses only the first match. A shared class inside a query loop does not automatically select the clicked item's content. Use dynamic Custom text for item-specific values, or leave the selector empty when the interaction's own element contains the text to copy.
+
+Test copying on the frontend over HTTPS and use a direct visitor click. The browser must support and allow clipboard writing. If clipboard access is unavailable or denied, or an Element text selector is invalid or matches nothing, Bricks runs **Copy failed**.
+
+### Copy result triggers {#copy-result-triggers}
+
+Add result interactions to the same element that owns the Copy to clipboard action:
+
+- **Copy successful** runs after the browser confirms that the text was copied.
+- **Copy failed** runs when copying fails.
+
+Use these triggers to show a message, update text, or open a popup. A separate Click interaction that displays “Copied” can run before copying finishes, so use **Copy successful** for confirmation feedback.
+
+Bricks does not add a notification automatically. Leave **Run only once** disabled if the feedback should update after each copy attempt.
+
+### Example: Copy a coupon code with feedback
+
+1. Add a Button labeled “Copy coupon” and a Basic Text element for the result message. Give the message element the CSS ID `copy-status`.
+2. Keep the message element visible and add the custom attribute `role` with the value `status` so assistive technology can announce text changes.
+3. On the Button, add **Click → Copy to clipboard**, select **Custom text**, and enter `SAVE20`.
+4. Add another interaction to the Button: **Copy successful → Set text**. Enter `Copied: %copyText%`, choose **CSS selector** as the target, and enter `#copy-status`.
+5. Add **Copy failed → Set text**, targeting the same message element, with the text “Could not copy. Select the coupon code and copy it manually.” Keep the coupon code visible on the page for this fallback.
+
+Preview the page, click the Button, and paste into a text field to check the copied value. The result message should change only after the copy attempt finishes.
+
+## Action: Set text {#set-text}
+
+Since Bricks 2.5, **Set text** replaces the target element's contents with the value of its **Text** field. Use **Self** to update the interaction's own element or **CSS selector** to update matching elements.
+
+Text is inserted as plain text. HTML markup is displayed literally, and existing child elements are removed. Target a dedicated message element rather than a container holding buttons, icons, or other content.
+
+With **Copy successful** or **Copy failed**, `%copyText%` inserts the copied or attempted text. It becomes empty if copying failed before the source text could be read. With other triggers, `%copyText%` remains literal text.
 
 ## Action: Scroll to {#scroll-to}
 
@@ -279,6 +390,21 @@ The storage actions use the same **Key** field as attribute actions:
 - **Browser storage: Count** reads the key as a number, defaults to `0`, increments it by one, and stores the result.
 
 Storage is especially useful with [interaction conditions](#conditions). For example, one interaction can count how many times a button was clicked, while another interaction only runs when that count is greater than `2`.
+
+Interaction fields accept dynamic data, so a key can be unique per post, for example `saved-{post_id}` on a button inside a query loop.
+
+### Example: Remember a saved state after reload {#example-remember-state}
+
+A save button on each card of a query loop can keep its state in the visitor's browser. Write the saved look as CSS for a class such as `is-saved` (for example, a filled icon), then add four interactions to the button:
+
+1. **Click**, **Toggle attribute**, key `class`, value `is-saved`, target **Self**. This switches the look.
+2. **Click**, **Browser storage: Count**, type **Local storage**, key `saved-{post_id}`. The first click stores `1`, the second click `2`.
+3. **Click**, **Browser storage: Remove**, type **Local storage**, key `saved-{post_id}`, with the condition **Local storage** `saved-{post_id}` `>=` `2`. The second click removes the key again, so the next click starts at `1`.
+4. **Content loaded**, **Set attribute**, key `class`, value `is-saved`, target **Self**, with the condition **Local storage** `saved-{post_id}` **Exists**. This marks the saved buttons again after a reload.
+
+Keep the interactions in this order. Interactions on the same trigger run one after another, and each condition is checked when its interaction runs. Two interactions that add and remove the same key on one click would undo each other.
+
+The saved state is stored in the visitor's browser, not in a user account. It is not shared between browsers or devices.
 
 ## Action: JavaScript (Function) {#javascript}
 
@@ -399,6 +525,10 @@ Bricks uses [Animate.css](https://animate.style/) for interaction animations.
 ### Action: Start animation {#animation-start}
 
 Set action to **Start animation** and choose an animation type, duration, and optional delay.
+
+Since Bricks 2.5, **Animation repetitions** controls how many times the animation plays. Leave it empty for one play, or enter a positive whole number such as `3` for three plays. Enter `-1` or `infinite` for continuous playback.
+
+A finite animation runs **Animation end** after its final repetition. An infinite animation never reaches that event. Use a finite value when another interaction depends on completion, or when an exit animation must finish before a popup closes.
 
 ![](imgs/bricks-interaction-start-animation-0dfa572425.png)
 

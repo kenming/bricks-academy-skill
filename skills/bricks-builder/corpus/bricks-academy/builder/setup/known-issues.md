@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/setup/known-issues.md"
 pageType: "article"
 section: "builder"
 category: "setup"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 ## When I open the builder I don't see the elements on the canvas {#empty-canvas}
 
@@ -235,7 +235,9 @@ If the filter element continues to display "Indexing in Progress" in the builder
 
 ![](imgs/indexer-always-stuck-issue-c9e684cd51.png)
 
-However, if the indexing jobs remain pending without any progress, it might be caused by specific firewall rules blocking the background process.
+Starting with Bricks 2.5, requesting another full reindex preserves pending jobs instead of restarting their progress. Use **Continue index job** to process the existing queue. Programmatic requests can continue without a browser login cookie, but later background passes still need working WP-Cron. See [Programmatic query filter reindexing](/developer/hooks/actions/bricks-query_filters-reindex/#background).
+
+If jobs still make no progress, check whether firewall rules block the background process.
 
 Best to check your website firewall settings or contact your hosting support. If your website is protected by HTTP Authentication, please add this [code snippet](/builder/dynamic-content/query-filters/#filter-index) in your child theme's functions.php as well.
 

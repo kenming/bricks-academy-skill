@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/elements/layout/block.md"
 pageType: "article"
 section: "builder"
 category: "elements"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 The Block element is one of the four [layout elements](/builder/styling/layout/) in Bricks (1.5+).
 
@@ -104,6 +104,12 @@ You can change the following Block default settings in your theme styles under "
 - `max-width`
 - `margin`
 - `padding`
+
+## Background lazy loading
+
+From Bricks 2.5, enable **Style > Background > Disable lazy load** to load this element's background images and videos without waiting for them to become visible. The checkbox is hidden when lazy loading is already disabled globally or for the page.
+
+See [Lazy Loading](/builder/features/lazy-loading/) for setup steps and how this differs from the Image and Logo elements' Loading controls.
 
 :::tip[Developer reference]
 See the [Block Schema](/developer/schema/elements/block/) for the full JSON schema of this element's settings and controls.

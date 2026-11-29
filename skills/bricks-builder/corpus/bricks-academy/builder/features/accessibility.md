@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/features/accessibility.md
 pageType: "article"
 section: "builder"
 category: "features"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 Accessibility (short: **a11y**), is the fine art of making your website as usable as possible by as many people as possible.
 
@@ -49,6 +49,8 @@ It is also important to mention that it is a good practice to avoid using links 
 ## Forms
 
 The Form element lets you add or remove field labels. Field labels are important to comply with a11y guidelines as they provide a description of what is expected to be input in each field. If you prefer to not present field labels, Bricks automatically adds the `aria-label` attribute to the field input using the label defined for each field in the builder.
+
+Since Bricks 2.5, [field descriptions](/builder/elements/general/form/#field-descriptions) let you add visible instructions below form controls. Bricks connects each control to its description using `aria-describedby`. Keep a clear field label alongside the description so visitors can identify the field and read its instructions.
 
 ## Keyboard navigation
 

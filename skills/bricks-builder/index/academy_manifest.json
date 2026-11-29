@@ -24,6 +24,18 @@
     "local_path": ""
   },
   {
+    "doc_id": "new:builder/dynamic-content/global-filters-filter-manager",
+    "origin": "academy",
+    "title": "Global Filters & Filter Manager",
+    "normalized_title": "global filters and filter manager",
+    "source_url": "https://academy.bricksbuilder.io/builder/dynamic-content/global-filters-filter-manager/",
+    "source_slug": "global-filters-filter-manager",
+    "fallback_slug": "global-filters-filter-manager",
+    "canonical_slug": "global-filters-filter-manager",
+    "section_or_category": "builder/dynamic-content",
+    "local_path": ""
+  },
+  {
     "doc_id": "new:builder/dynamic-content/global-queries-query-manager",
     "origin": "academy",
     "title": "Global Queries & Query Manager",
@@ -212,6 +224,18 @@
     "source_slug": "filter-datepicker",
     "fallback_slug": "filter-datepicker",
     "canonical_slug": "datepicker",
+    "section_or_category": "builder/elements",
+    "local_path": ""
+  },
+  {
+    "doc_id": "new:builder/elements/filter/filter-geolocation",
+    "origin": "academy",
+    "title": "Filter Geolocation",
+    "normalized_title": "filter geolocation",
+    "source_url": "https://academy.bricksbuilder.io/builder/elements/filter/filter-geolocation/",
+    "source_slug": "filter-geolocation",
+    "fallback_slug": "filter-geolocation",
+    "canonical_slug": "geolocation",
     "section_or_category": "builder/elements",
     "local_path": ""
   },
@@ -800,6 +824,18 @@
     "source_slug": "logo",
     "fallback_slug": "logo",
     "canonical_slug": "logo",
+    "section_or_category": "builder/elements",
+    "local_path": ""
+  },
+  {
+    "doc_id": "new:builder/elements/media/lottie",
+    "origin": "academy",
+    "title": "Lottie",
+    "normalized_title": "lottie",
+    "source_url": "https://academy.bricksbuilder.io/builder/elements/media/lottie/",
+    "source_slug": "lottie",
+    "fallback_slug": "lottie",
+    "canonical_slug": "lottie",
     "section_or_category": "builder/elements",
     "local_path": ""
   },
@@ -1944,6 +1980,18 @@
     "local_path": ""
   },
   {
+    "doc_id": "new:builder/features/lazy-loading",
+    "origin": "academy",
+    "title": "Lazy Loading",
+    "normalized_title": "lazy loading",
+    "source_url": "https://academy.bricksbuilder.io/builder/features/lazy-loading/",
+    "source_slug": "lazy-loading",
+    "fallback_slug": "lazy-loading",
+    "canonical_slug": "lazy-loading",
+    "section_or_category": "builder/features",
+    "local_path": ""
+  },
+  {
     "doc_id": "new:builder/features/maintenance-mode",
     "origin": "academy",
     "title": "Maintenance Mode",
@@ -2220,6 +2268,18 @@
     "local_path": ""
   },
   {
+    "doc_id": "new:builder/interface/drafts",
+    "origin": "academy",
+    "title": "Drafts",
+    "normalized_title": "drafts",
+    "source_url": "https://academy.bricksbuilder.io/builder/interface/drafts/",
+    "source_slug": "drafts",
+    "fallback_slug": "drafts",
+    "canonical_slug": "drafts",
+    "section_or_category": "builder/interface",
+    "local_path": ""
+  },
+  {
     "doc_id": "new:builder/interface/editing-elements",
     "origin": "academy",
     "title": "Adding & Editing Elements",
@@ -2240,6 +2300,30 @@
     "source_slug": "editing-with-bricks",
     "fallback_slug": "editing-with-bricks",
     "canonical_slug": "editing-with-bricks",
+    "section_or_category": "builder/interface",
+    "local_path": ""
+  },
+  {
+    "doc_id": "new:builder/interface/explore-alternatives",
+    "origin": "academy",
+    "title": "Explore Alternatives and Compare",
+    "normalized_title": "explore alternatives and compare",
+    "source_url": "https://academy.bricksbuilder.io/builder/interface/explore-alternatives/",
+    "source_slug": "explore-alternatives",
+    "fallback_slug": "explore-alternatives",
+    "canonical_slug": "explore-alternatives",
+    "section_or_category": "builder/interface",
+    "local_path": ""
+  },
+  {
+    "doc_id": "new:builder/interface/global-data-history",
+    "origin": "academy",
+    "title": "Global Data Revisions",
+    "normalized_title": "global data revisions",
+    "source_url": "https://academy.bricksbuilder.io/builder/interface/global-data-history/",
+    "source_slug": "global-data-history",
+    "fallback_slug": "global-data-history",
+    "canonical_slug": "global-data-history",
     "section_or_category": "builder/interface",
     "local_path": ""
   },
@@ -2280,6 +2364,18 @@
     "local_path": ""
   },
   {
+    "doc_id": "new:builder/interface/review-links",
+    "origin": "academy",
+    "title": "Review Links",
+    "normalized_title": "review links",
+    "source_url": "https://academy.bricksbuilder.io/builder/interface/review-links/",
+    "source_slug": "review-links",
+    "fallback_slug": "review-links",
+    "canonical_slug": "review-links",
+    "section_or_category": "builder/interface",
+    "local_path": ""
+  },
+  {
     "doc_id": "new:builder/interface/revisions",
     "origin": "academy",
     "title": "Revisions",
@@ -2300,6 +2396,42 @@
     "source_slug": "save-publish",
     "fallback_slug": "save-publish",
     "canonical_slug": "save-publish",
+    "section_or_category": "builder/interface",
+    "local_path": ""
+  },
+  {
+    "doc_id": "new:builder/interface/site-versions",
+    "origin": "academy",
+    "title": "Site Versions",
+    "normalized_title": "site versions",
+    "source_url": "https://academy.bricksbuilder.io/builder/interface/site-versions/",
+    "source_slug": "site-versions",
+    "fallback_slug": "site-versions",
+    "canonical_slug": "site-versions",
+    "section_or_category": "builder/interface",
+    "local_path": ""
+  },
+  {
+    "doc_id": "new:builder/interface/structure-panel-search",
+    "origin": "academy",
+    "title": "Structure Panel Search and Filters",
+    "normalized_title": "structure panel search and filters",
+    "source_url": "https://academy.bricksbuilder.io/builder/interface/structure-panel-search/",
+    "source_slug": "structure-panel-search",
+    "fallback_slug": "structure-panel-search",
+    "canonical_slug": "structure-panel-search",
+    "section_or_category": "builder/interface",
+    "local_path": ""
+  },
+  {
+    "doc_id": "new:builder/interface/undo-redo-history",
+    "origin": "academy",
+    "title": "Undo, Redo & History",
+    "normalized_title": "undo redo and history",
+    "source_url": "https://academy.bricksbuilder.io/builder/interface/undo-redo-history/",
+    "source_slug": "undo-redo-history",
+    "fallback_slug": "undo-redo-history",
+    "canonical_slug": "undo-redo-history",
     "section_or_category": "builder/interface",
     "local_path": ""
   },
@@ -2388,6 +2520,18 @@
     "local_path": ""
   },
   {
+    "doc_id": "new:builder/styling/build-a-design-system",
+    "origin": "academy",
+    "title": "Build a Design System in Bricks",
+    "normalized_title": "build a design system in bricks",
+    "source_url": "https://academy.bricksbuilder.io/builder/styling/build-a-design-system/",
+    "source_slug": "build-a-design-system",
+    "fallback_slug": "build-a-design-system",
+    "canonical_slug": "build-a-design-system",
+    "section_or_category": "builder/styling",
+    "local_path": ""
+  },
+  {
     "doc_id": "new:builder/styling/cascade-layer",
     "origin": "academy",
     "title": "Cascade layer",
@@ -2436,6 +2580,18 @@
     "local_path": ""
   },
   {
+    "doc_id": "new:builder/styling/fluid-spacing",
+    "origin": "academy",
+    "title": "Fluid Spacing",
+    "normalized_title": "fluid spacing",
+    "source_url": "https://academy.bricksbuilder.io/builder/styling/fluid-spacing/",
+    "source_slug": "fluid-spacing",
+    "fallback_slug": "fluid-spacing",
+    "canonical_slug": "fluid-spacing",
+    "section_or_category": "builder/styling",
+    "local_path": ""
+  },
+  {
     "doc_id": "new:builder/styling/fluid-typography",
     "origin": "academy",
     "title": "Fluid Typography",
@@ -2456,6 +2612,18 @@
     "source_slug": "font-manager",
     "fallback_slug": "font-manager",
     "canonical_slug": "font-manager",
+    "section_or_category": "builder/styling",
+    "local_path": ""
+  },
+  {
+    "doc_id": "new:builder/styling/generate-classes",
+    "origin": "academy",
+    "title": "Generate Classes",
+    "normalized_title": "generate classes",
+    "source_url": "https://academy.bricksbuilder.io/builder/styling/generate-classes/",
+    "source_slug": "generate-classes",
+    "fallback_slug": "generate-classes",
+    "canonical_slug": "generate-classes",
     "section_or_category": "builder/styling",
     "local_path": ""
   },
@@ -3588,6 +3756,18 @@
     "local_path": ""
   },
   {
+    "doc_id": "new:developer/hooks/actions/bricks-query_filters-reindex",
+    "origin": "academy",
+    "title": "Action: bricks/query_filters/reindex",
+    "normalized_title": "action bricks/query filters/reindex",
+    "source_url": "https://academy.bricksbuilder.io/developer/hooks/actions/bricks-query_filters-reindex/",
+    "source_slug": "bricks-query_filters-reindex",
+    "fallback_slug": "bricks-query_filters-reindex",
+    "canonical_slug": "bricks-query-filters-reindex",
+    "section_or_category": "developer/hooks",
+    "local_path": ""
+  },
+  {
     "doc_id": "new:developer/hooks/actions/bricks-render_popup_content-start",
     "origin": "academy",
     "title": "Action: bricks/render_popup_content/start",
@@ -4076,6 +4256,18 @@
     "source_slug": "bricks-database-get_all_templates_cache_key",
     "fallback_slug": "bricks-database-get_all_templates_cache_key",
     "canonical_slug": "bricks-database-get-all-templates-cache-key",
+    "section_or_category": "developer/hooks",
+    "local_path": ""
+  },
+  {
+    "doc_id": "new:developer/hooks/filters/bricks-drafts-keep_days",
+    "origin": "academy",
+    "title": "Filter: bricks/drafts/keep_days",
+    "normalized_title": "filter bricks/drafts/keep days",
+    "source_url": "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-drafts-keep_days/",
+    "source_slug": "bricks-drafts-keep_days",
+    "fallback_slug": "bricks-drafts-keep_days",
+    "canonical_slug": "bricks-drafts-keep-days",
     "section_or_category": "developer/hooks",
     "local_path": ""
   },
@@ -4704,6 +4896,30 @@
     "local_path": ""
   },
   {
+    "doc_id": "new:developer/hooks/filters/bricks-global_history-keep_days",
+    "origin": "academy",
+    "title": "Filter: bricks/global_history/keep_days",
+    "normalized_title": "filter bricks/global history/keep days",
+    "source_url": "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-global_history-keep_days/",
+    "source_slug": "bricks-global_history-keep_days",
+    "fallback_slug": "bricks-global_history-keep_days",
+    "canonical_slug": "bricks-global-history-keep-days",
+    "section_or_category": "developer/hooks",
+    "local_path": ""
+  },
+  {
+    "doc_id": "new:developer/hooks/filters/bricks-global_history-keep_latest",
+    "origin": "academy",
+    "title": "Filter: bricks/global_history/keep_latest",
+    "normalized_title": "filter bricks/global history/keep latest",
+    "source_url": "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-global_history-keep_latest/",
+    "source_slug": "bricks-global_history-keep_latest",
+    "fallback_slug": "bricks-global_history-keep_latest",
+    "canonical_slug": "bricks-global-history-keep-latest",
+    "section_or_category": "developer/hooks",
+    "local_path": ""
+  },
+  {
     "doc_id": "new:developer/hooks/filters/bricks-handle_no_results_children_elements",
     "origin": "academy",
     "title": "Filter: bricks/handle_no_results_children_elements",
@@ -5088,6 +5304,18 @@
     "local_path": ""
   },
   {
+    "doc_id": "new:developer/hooks/filters/bricks-query_filters-default_value",
+    "origin": "academy",
+    "title": "Filter: bricks/query_filters/default_value",
+    "normalized_title": "filter bricks/query filters/default value",
+    "source_url": "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-query_filters-default_value/",
+    "source_slug": "bricks-query_filters-default_value",
+    "fallback_slug": "bricks-query_filters-default_value",
+    "canonical_slug": "bricks-query-filters-default-value",
+    "section_or_category": "developer/hooks",
+    "local_path": ""
+  },
+  {
     "doc_id": "new:developer/hooks/filters/bricks-query_filters-element_data",
     "origin": "academy",
     "title": "Filter: bricks/query_filters/element_data",
@@ -5336,6 +5564,18 @@
     "source_slug": "bricks-rtl_languages",
     "fallback_slug": "bricks-rtl_languages",
     "canonical_slug": "bricks-rtl-languages",
+    "section_or_category": "developer/hooks",
+    "local_path": ""
+  },
+  {
+    "doc_id": "new:developer/hooks/filters/bricks-section_template-run_on_hook",
+    "origin": "academy",
+    "title": "Filter: bricks/section_template/run_on_hook",
+    "normalized_title": "filter bricks/section template/run on hook",
+    "source_url": "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-section_template-run_on_hook/",
+    "source_slug": "bricks-section_template-run_on_hook",
+    "fallback_slug": "bricks-section_template-run_on_hook",
+    "canonical_slug": "bricks-section-template-run-on-hook",
     "section_or_category": "developer/hooks",
     "local_path": ""
   },
@@ -5648,6 +5888,30 @@
     "source_slug": "bricks-woocommerce-products_orderby_options",
     "fallback_slug": "bricks-woocommerce-products_orderby_options",
     "canonical_slug": "bricks-woocommerce-products-orderby-options",
+    "section_or_category": "developer/hooks",
+    "local_path": ""
+  },
+  {
+    "doc_id": "new:developer/hooks/filters/bricks-woocommerce-shipping_options-primary_label",
+    "origin": "academy",
+    "title": "Filter: bricks/woocommerce/shipping_options/primary_label",
+    "normalized_title": "filter bricks/woocommerce/shipping options/primary label",
+    "source_url": "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-woocommerce-shipping_options-primary_label/",
+    "source_slug": "bricks-woocommerce-shipping_options-primary_label",
+    "fallback_slug": "bricks-woocommerce-shipping_options-primary_label",
+    "canonical_slug": "bricks-woocommerce-shipping-options-primary-label",
+    "section_or_category": "developer/hooks",
+    "local_path": ""
+  },
+  {
+    "doc_id": "new:developer/hooks/filters/bricks-woocommerce-shipping_options-secondary_label",
+    "origin": "academy",
+    "title": "Filter: bricks/woocommerce/shipping_options/secondary_label",
+    "normalized_title": "filter bricks/woocommerce/shipping options/secondary label",
+    "source_url": "https://academy.bricksbuilder.io/developer/hooks/filters/bricks-woocommerce-shipping_options-secondary_label/",
+    "source_slug": "bricks-woocommerce-shipping_options-secondary_label",
+    "fallback_slug": "bricks-woocommerce-shipping_options-secondary_label",
+    "canonical_slug": "bricks-woocommerce-shipping-options-secondary-label",
     "section_or_category": "developer/hooks",
     "local_path": ""
   },
@@ -6792,6 +7056,18 @@
     "local_path": ""
   },
   {
+    "doc_id": "new:developer/schema/controls/filter-definition-manager",
+    "origin": "academy",
+    "title": "Filter Definition Manager Control Schema",
+    "normalized_title": "filter definition manager control schema",
+    "source_url": "https://academy.bricksbuilder.io/developer/schema/controls/filter-definition-manager/",
+    "source_slug": "filter-definition-manager",
+    "fallback_slug": "filter-definition-manager",
+    "canonical_slug": "definition-manager",
+    "section_or_category": "developer/schema",
+    "local_path": ""
+  },
+  {
     "doc_id": "new:developer/schema/controls/filters",
     "origin": "academy",
     "title": "Filters Control Schema",
@@ -7344,6 +7620,18 @@
     "local_path": ""
   },
   {
+    "doc_id": "new:developer/schema/elements/filter-geolocation",
+    "origin": "academy",
+    "title": "Filter - Geolocation Schema",
+    "normalized_title": "filter geolocation schema",
+    "source_url": "https://academy.bricksbuilder.io/developer/schema/elements/filter-geolocation/",
+    "source_slug": "filter-geolocation",
+    "fallback_slug": "filter-geolocation",
+    "canonical_slug": "geolocation",
+    "section_or_category": "developer/schema",
+    "local_path": ""
+  },
+  {
     "doc_id": "new:developer/schema/elements/filter-radio",
     "origin": "academy",
     "title": "Filter - Radio Schema",
@@ -7532,6 +7820,18 @@
     "source_slug": "logo",
     "fallback_slug": "logo",
     "canonical_slug": "logo",
+    "section_or_category": "developer/schema",
+    "local_path": ""
+  },
+  {
+    "doc_id": "new:developer/schema/elements/lottie",
+    "origin": "academy",
+    "title": "Lottie Schema",
+    "normalized_title": "lottie schema",
+    "source_url": "https://academy.bricksbuilder.io/developer/schema/elements/lottie/",
+    "source_slug": "lottie",
+    "fallback_slug": "lottie",
+    "canonical_slug": "lottie",
     "section_or_category": "developer/schema",
     "local_path": ""
   },

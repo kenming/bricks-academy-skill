@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/developer/schema/elements/product
 pageType: "article"
 section: "developer"
 category: "schema"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 import SchemaJson from '../../../../../components/SchemaJson.astro'
 
@@ -23,6 +23,7 @@ import SchemaJson from '../../../../../components/SchemaJson.astro'
 
 | Key | Type | Label | CSS |
 |---|---|---|---|
+| `alwaysShowStockStatus` | checkbox | Always show stock status | — |
 | `inStockText` | text | inStockText | — |
 | `inStockTypography` | typography | Typography | `font` on `.in-stock` |
 | `inStockBackgroundColor` | color | Background color | `background-color` on `.in-stock` |
@@ -32,6 +33,10 @@ import SchemaJson from '../../../../../components/SchemaJson.astro'
 | `outOfStockText` | text | outOfStockText | — |
 | `outOfStockTypography` | typography | Typography | `font` on `.out-of-stock` |
 | `outOfStockBackgroundColor` | color | Background color | `background-color` on `.out-of-stock` |
+
+## Bricks 2.4.3 stock status setting
+
+Set `alwaysShowStockStatus` to `true` to show stock status when stock quantity management is disabled for the product. When the setting is absent or `false`, Bricks does not force an “In stock” message where WooCommerce normally leaves it empty. This setting does not enable stock quantity management.
 
 ## Inherited CSS controls
 
@@ -57,6 +62,8 @@ Shared CSS controls available on all elements. Keys are prefixed with `_` and su
 | `_zIndex` | number | Z-index | `z-index` |
 | `_order` | number | _order | `order` |
 | `_display` | select | Display | `display`, `align-items` |
+| `_columns` | text | Columns | `columns` |
+| `_columnGap` | number | Column gap | `column-gap` |
 | `_visibility` | select | Visibility | `visibility` |
 | `_overflow` | text | Overflow | `overflow` |
 | `_opacity` | number | Opacity | `opacity` |

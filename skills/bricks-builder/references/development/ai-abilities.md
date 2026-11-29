@@ -30,7 +30,7 @@ outputs.
   frontend. Use returned revision IDs for rollback when supported.
 - Remember that post and template element writes can create Bricks revisions,
   while global classes, variables, Theme Styles, components, and other global
-  data are not protected by post revisions. Keep a separate recoverable backup
+  data are not protected by post revisions. Newer versions may expose separate global history; discover and verify that capability rather than assuming it exists. Keep a separate recoverable backup
   for global writes.
 
 If the required ability is unavailable, fall back to the Builder UI, supported

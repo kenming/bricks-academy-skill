@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/developer/schema/controls/text-sh
 pageType: "article"
 section: "developer"
 category: "schema"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 import SchemaJson from '../../../../../components/SchemaJson.astro'
 
@@ -16,4 +16,5 @@ import SchemaJson from '../../../../../components/SchemaJson.astro'
 
 | Property | Type | Description |
 |---|---|---|
-| `values` | array | — |
+| `values` | object | — |
+| `color` | any | Color value in various formats |

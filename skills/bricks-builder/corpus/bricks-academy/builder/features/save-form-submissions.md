@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/features/save-form-submis
 pageType: "article"
 section: "builder"
 category: "features"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 Bricks 1.9.2 introduced the ability to save Form element submissions in your WordPress database. Once enabled globally, each form can use the **Save submission** action to store entries in a Bricks-managed database table and review them from the WordPress dashboard.
 
@@ -115,6 +115,8 @@ This action permanently removes all submissions for the selected form, so make s
 Click a form name on the overview page to view all entries for that specific form.
 
 ![](imgs/form-submissions-single-form-view-0ce503b06f.png)
+
+The table has one column per form field, using the field label as the column title, followed by metadata columns. **Referrer** links to the page the form was submitted from, which tells you which post an entry belongs to when the form sits in a template.
 
 Click **Screen options** in the top-right corner to toggle metadata columns. Available metadata columns include Date, Browser, IP address, OS, Referrer, and User.
 

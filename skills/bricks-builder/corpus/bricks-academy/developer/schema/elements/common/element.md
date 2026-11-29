@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/developer/schema/elements/common/
 pageType: "article"
 section: "developer"
 category: "schema"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 import SchemaJson from '../../../../../../components/SchemaJson.astro'
 
@@ -39,7 +39,7 @@ The `settings` object combines three layers of keys:
 
 ## Meta-settings
 
-These keys can appear in any element's `settings` object. They are not included in per-element schemas to avoid duplication across 182+ elements.
+These keys can appear in any element's `settings` object. They are not included in per-element schemas to avoid duplication across 184+ elements.
 
 ### `_cssGlobalClasses`
 

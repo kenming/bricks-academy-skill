@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/developer/schema/elements/product
 pageType: "article"
 section: "developer"
 category: "schema"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 import SchemaJson from '../../../../../components/SchemaJson.astro'
 
@@ -76,12 +76,12 @@ import SchemaJson from '../../../../../components/SchemaJson.astro'
 | `variableText` | text | Variable product | — |
 | `groupedText` | text | Grouped product | — |
 | `externalText` | text | External product | — |
-| `buttonMargin` | spacing | Margin | `margin` on `.cart .single_add_to_cart_button, a.button[data-product_id]` |
-| `buttonPadding` | spacing | Padding | `padding` on `.cart .single_add_to_cart_button, a.button[data-product_id]` |
-| `buttonWidth` | number | Width | `min-width` on `.cart .single_add_to_cart_button, a.button[data-product_id]` |
-| `buttonBackgroundColor` | color | Background color | `background-color` on `.cart .single_add_to_cart_button, a.button[data-product_id]` |
-| `buttonBorder` | border | Border | `border` on `.cart .single_add_to_cart_button, a.button[data-product_id]` |
-| `buttonTypography` | typography | Typography | `font` on `.cart .single_add_to_cart_button, a.button[data-product_id]` |
+| `buttonMargin` | spacing | Margin | `margin` on `.cart .single_add_to_cart_button, a.button[data-product_id], button.button[data-product_id]` |
+| `buttonPadding` | spacing | Padding | `padding` on `.cart .single_add_to_cart_button, a.button[data-product_id], button.button[data-product_id]` |
+| `buttonWidth` | number | Width | `min-width` on `.cart .single_add_to_cart_button, a.button[data-product_id], button.button[data-product_id]` |
+| `buttonBackgroundColor` | color | Background color | `background-color` on `.cart .single_add_to_cart_button, a.button[data-product_id], button.button[data-product_id]` |
+| `buttonBorder` | border | Border | `border` on `.cart .single_add_to_cart_button, a.button[data-product_id], button.button[data-product_id]` |
+| `buttonTypography` | typography | Typography | `font` on `.cart .single_add_to_cart_button, a.button[data-product_id], button.button[data-product_id]` |
 | `icon` | icon | Icon | — |
 | `iconTypography` | typography | Icon typography | `font` on `.icon` |
 | `iconOnly` | checkbox | Icon only | — |
@@ -139,6 +139,8 @@ Shared CSS controls available on all elements. Keys are prefixed with `_` and su
 | `_zIndex` | number | Z-index | `z-index` |
 | `_order` | number | _order | `order` |
 | `_display` | select | Display | `display`, `align-items` |
+| `_columns` | text | Columns | `columns` |
+| `_columnGap` | number | Column gap | `column-gap` |
 | `_visibility` | select | Visibility | `visibility` |
 | `_overflow` | text | Overflow | `overflow` |
 | `_opacity` | number | Opacity | `opacity` |

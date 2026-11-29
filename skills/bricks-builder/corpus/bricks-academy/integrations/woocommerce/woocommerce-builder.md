@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/integrations/woocommerce/woocomme
 pageType: "article"
 section: "integrations"
 category: "woocommerce"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 WooCommerce is a free plugin to manage the e-commerce functionality of your WordPress site. It is the world's most popular open-source solution to create and manage a shop on the Internet, and therefore Bricks proudly integrates with it.
 
@@ -194,6 +194,8 @@ On checkout thank you and order receipt templates, Bricks also supports order ta
 `{woo_order_payment_title}` - Returns the order payment method.
 
 `{woo_order_email}` - Returns the order email.
+
+`{woo_order_failed_text}` - Returns the failed-order message. Requires advanced modular elements. See [Failed-order text](/integrations/woocommerce/woocommerce-v2-query-loops-dynamic-tags/#failed-order-text).
 
 You can use the basic dynamic tags as well.
 

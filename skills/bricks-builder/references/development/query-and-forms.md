@@ -23,4 +23,4 @@ Form fields and submit actions are repeaters with type-specific settings. Availa
 
 Treat all submitted values as untrusted. Sanitize by destination, validate permissions and nonces where applicable, restrict uploads, and keep credentials outside element data and public repositories.
 
-Avoid disabling capability checks for create/update operations without an explicit security review.
+Avoid disabling capability checks for create/update operations without an explicit security review. For registration forms, verify the assigned role and its effective capabilities; do not bypass privileged-role checks. Keep submitted values literal when rendering Dynamic Data: do not recursively interpret user-supplied tag syntax or weaken the active version's output escaping.

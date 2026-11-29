@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/developer/schema/elements/filter-
 pageType: "article"
 section: "developer"
 category: "schema"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 import SchemaJson from '../../../../../components/SchemaJson.astro'
 
@@ -24,11 +24,13 @@ import SchemaJson from '../../../../../components/SchemaJson.astro'
 | Key | Type | Label | CSS |
 |---|---|---|---|
 | `filterQueryId` | query-list | Target query | — |
+| `filterDefinitionId` | filter-definition-manager | Global filter | — |
 | `filterNiceName` | text | URL parameter | — |
 | `filterApplyOn` | select | Apply on | — |
 | `filterActivePrefix` | text | Prefix | — |
 | `filterActiveSuffix` | text | Suffix | — |
 | `filterActiveTitle` | text | Title | — |
+| `filterDefaultValue` | text | Default value | — |
 | `filterInputDebounce` | number | Debounce | — |
 | `filterMinChars` | number | Min. characters | — |
 | `filterEnterAction` | select | Enter action | — |
@@ -37,6 +39,7 @@ import SchemaJson from '../../../../../components/SchemaJson.astro'
 | `newTab` | checkbox | Open in new tab | — |
 | `searchCriteriaCustom` | checkbox | Custom search criteria | — |
 | `useWeightScore` | checkbox | Use weight score | — |
+| `searchPostMatchAnyWord` | checkbox | Match any word | — |
 | `searchPostFields` | checkbox | Search post fields | — |
 | `searchPostQuery` | repeater | Post fields | — |
 | `searchPostMeta` | checkbox | Search post meta fields | — |
@@ -96,6 +99,8 @@ Shared CSS controls available on all elements. Keys are prefixed with `_` and su
 | `_zIndex` | number | Z-index | `z-index` |
 | `_order` | number | _order | `order` |
 | `_display` | select | Display | `display`, `align-items` |
+| `_columns` | text | Columns | `columns` |
+| `_columnGap` | number | Column gap | `column-gap` |
 | `_visibility` | select | Visibility | `visibility` |
 | `_overflow` | text | Overflow | `overflow` |
 | `_opacity` | number | Opacity | `opacity` |

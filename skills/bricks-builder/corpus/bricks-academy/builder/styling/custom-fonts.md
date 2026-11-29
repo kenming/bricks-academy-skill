@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/styling/custom-fonts.md"
 pageType: "article"
 section: "builder"
 category: "styling"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 Your website typography has a huge impact on how your site is perceived, and it'll pay off to spend some time to get this aspect right.
 
@@ -20,7 +20,7 @@ You can also preload uploaded custom fonts under **Bricks > Settings > Performan
 
 ## How To Create & Upload Custom Fonts
 
-https://youtu.be/Zu2RZFl6eAE
+https://youtu.be/6QB84hoycgw
 
 To create a new custom font go to **Bricks > Custom Fonts** in your WordPress dashboard, and click **Add New**.
 

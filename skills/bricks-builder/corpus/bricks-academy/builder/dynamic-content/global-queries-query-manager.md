@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/dynamic-content/global-qu
 pageType: "article"
 section: "builder"
 category: "dynamic-content"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 https://youtu.be/b4nGPJIE5rE
 
@@ -191,6 +191,8 @@ Query Filters target the loop element, not the global query definition.
 That means you can reuse one global query in several places and use different filter layouts around each loop. Each filter element still needs the correct target query ID for the loop instance it should control.
 
 If you change the global query's object type or base query settings, all filtered instances may be affected.
+
+Starting with Bricks 2.5, [Global Filters](/builder/dynamic-content/query-filters/#global-filters) share a filter's behavior across elements of the same type. They are separate from Global Queries. Two linked filters targeting the same loop synchronize selections. Reusing that filter definition on another loop shares its settings while keeping the second loop's selections independent.
 
 ## Template Import And Remote Templates {#templates}
 

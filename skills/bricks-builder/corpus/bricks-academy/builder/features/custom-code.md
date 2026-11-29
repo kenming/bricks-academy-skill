@@ -6,11 +6,11 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/features/custom-code.md"
 pageType: "article"
 section: "builder"
 category: "features"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 Bricks allows you to add custom code (CSS, JavaScript, HTML, and PHP) to different parts of your website.
 
-https://www.youtube.com/watch?v=LiYwBZ_R-f8
+https://www.youtube.com/watch?v=oJNm1AFgAGU
 
 ## Where custom code can be added
 
@@ -144,7 +144,7 @@ When **Execute code** is enabled, Bricks verifies the code signature before runn
 The Code element also has optional execution settings:
 
 - **Parse dynamic data**: Parses Bricks dynamic data inside the executable PHP/HTML.
-- **Suppress PHP errors**: Hides PHP errors unless the URL includes `brx_code_errors`.
+- **Suppress PHP errors**: Hides caught error diagnostics for the element. Adding `brx_code_errors=1` overrides suppression only for an authorized user; it does not grant diagnostic access. See [Inspect PHP execution errors](/builder/elements/general/code/#php-errors) for permissions and frontend behavior.
 - **Render without wrapper**: Outputs the executed result without the Code element wrapper on the frontend.
 
 ## Security checklist

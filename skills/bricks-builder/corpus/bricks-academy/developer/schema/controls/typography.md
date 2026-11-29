@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/developer/schema/controls/typogra
 pageType: "article"
 section: "developer"
 category: "schema"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 import SchemaJson from '../../../../../components/SchemaJson.astro'
 
@@ -17,6 +17,7 @@ import SchemaJson from '../../../../../components/SchemaJson.astro'
 | Property | Type | Description |
 |---|---|---|
 | `font-family` | string | — |
+| `fallback` | string | Font stack appended to font-family, e.g. "Arial, sans-serif" |
 | `font-size` | string | — |
 | `font-weight` | string \| integer | — |
 | `font-style` | string | One of: `normal`, `italic`, `oblique` |
@@ -26,3 +27,8 @@ import SchemaJson from '../../../../../components/SchemaJson.astro'
 | `text-transform` | string | One of: `none`, `uppercase`, `lowercase`, `capitalize` |
 | `text-decoration` | string | — |
 | `color` | any | Color value in various formats |
+| `font-variants` | array | Font variants to load (theme style Body and All headings typography only). Not output as CSS. |
+| `font-variation-settings` | string | — |
+| `white-space` | string | — |
+| `text-wrap` | string | — |
+| `text-shadow` | object | Text shadow settings |

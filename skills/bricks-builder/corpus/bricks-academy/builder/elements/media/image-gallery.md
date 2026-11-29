@@ -6,13 +6,13 @@ markdownUrl: "https://academy.bricksbuilder.io/builder/elements/media/image-gall
 pageType: "article"
 section: "builder"
 category: "elements"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 The Image Gallery element displays a collection of images in various layouts with optional lightbox functionality.
 
 ## Settings
 
-- **Images** (image-gallery) - Select and upload images for the gallery.
+- **Images** (image-gallery) - Select and upload images for the gallery. Since Bricks 2.5, drop local images onto this control to append them, or hold **Shift** while dropping to replace the selection. See [Drop images onto an Image Gallery](/builder/features/media-browser/#drop-images-onto-an-image-gallery).
 
 - **Layout** (select) - Gallery layout type. Options: `grid`, `masonry`, `metro`. Default: `grid`.
 

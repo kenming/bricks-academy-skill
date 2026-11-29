@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/developer/schema/elements/post-na
 pageType: "article"
 section: "developer"
 category: "schema"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 import SchemaJson from '../../../../../components/SchemaJson.astro'
 
@@ -36,6 +36,9 @@ import SchemaJson from '../../../../../components/SchemaJson.astro'
 | `titleTypography` | typography | Title typography | `font` on `.title` |
 | `prevJustifyContent` | justify-content | Alignment | `justify-content` on `.prev-post` |
 | `nextJustifyContent` | justify-content | Alignment | `justify-content` on `.next-post` |
+| `prevArrow` | icon | Prev arrow | `—` on `.bricks-swiper-button-prev > *` |
+| `nextArrow` | icon | Next arrow | `—` on `.bricks-swiper-button-next > *` |
+| `arrowTypography` | typography | Typography | `font` on `.swiper-button` |
 | `image` | checkbox | Show image | — |
 | `imageSize` | select | Size | — |
 | `imageHeight` | number | Height | `height` on `.image` |
@@ -66,6 +69,8 @@ Shared CSS controls available on all elements. Keys are prefixed with `_` and su
 | `_zIndex` | number | Z-index | `z-index` |
 | `_order` | number | _order | `order` |
 | `_display` | select | Display | `display`, `align-items` |
+| `_columns` | text | Columns | `columns` |
+| `_columnGap` | number | Column gap | `column-gap` |
 | `_visibility` | select | Visibility | `visibility` |
 | `_overflow` | text | Overflow | `overflow` |
 | `_opacity` | number | Opacity | `opacity` |

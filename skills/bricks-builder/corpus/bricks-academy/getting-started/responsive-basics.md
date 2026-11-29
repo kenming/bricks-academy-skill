@@ -6,7 +6,7 @@ markdownUrl: "https://academy.bricksbuilder.io/getting-started/responsive-basics
 pageType: "article"
 section: "getting-started"
 category: "responsive-basics"
-lastmod: "2026-09-30T17:19:56.000Z"
+lastmod: "2026-11-26T00:53:35.000Z"
 ---
 https://youtu.be/oRHy8hRMP94
 

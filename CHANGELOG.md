@@ -4,6 +4,9 @@
 
 ### Changed
 
+- Refreshed the Academy snapshot to 849 documents, 758 local images, and 79 external embeds. The upstream snapshot includes Bricks 2.5 documentation; it does not establish 2.5 runtime compatibility.
+- Reviewed newly detected hook call sites against Bricks 2.4.6 and clarified version gating, form registration role checks, submitted Dynamic Data protection, and global-history verification.
+
 - Added a concise README callout linking the 50-page Bricks Builder Skill Handbook on Agensi in both English and Traditional Chinese.
 - Refreshed the Academy snapshot for Bricks 2.4.2 while retaining `824`
   documents, `632` local images, and `51` external embeds. The updated corpus
