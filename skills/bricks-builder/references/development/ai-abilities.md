@@ -4,16 +4,27 @@ Bricks 2.4 introduced experimental abilities through the WordPress Abilities
 API. When the user's authorized site exposes them through MCP or WP-CLI, prefer
 these permission-aware operations over direct post-meta or option mutation.
 
+## Choose the workflow
+
+- Use the bundled Academy corpus and development references for documentation and code guidance; no MCP connection or official skills are required for lookup.
+- Official Bricks Skills are optional client-side workflow guidance, not additional runtime abilities or permissions. If the agent can load a relevant, version-compatible official skill, use it for the specialized workflow; otherwise follow this reference.
+- Use the authorized MCP connection or WP-CLI Abilities API when available. Discover capabilities independently of whether official skills are installed. The dispatcher is an alternative exposure path, not a way to bypass restrictions.
+- Check the active version and runtime schema before using newer workflows. For example, Bricks 2.5 draft and site-version documentation does not establish their availability on a 2.4 installation. Do not silently substitute a live write for an unavailable draft workflow.
+- Consult the bundled Academy guide on AI Abilities and Skills for setup and version-specific details; use the runtime as authority for actual availability.
+
 ## Start and discover
 
-1. Call the start, version, and ability-status operations before planning a
-   mutation.
+1. Before planning a mutation, obtain the start, version, and ability-status
+   results. Reuse results from the same target and unchanged runtime context
+   when still valid; refresh if the site, identity, version, or permissions change.
 2. Confirm the connected Bricks version, enabled abilities, authenticated user,
    and relevant WordPress and Builder permissions.
 3. Use runtime schema and read operations for the exact resource. Do not assume
    that every registered ability is enabled or directly exposed as an MCP tool.
-4. If an ability is not a direct tool, discover and call it through the MCP
-   Adapter dispatcher rather than guessing a tool name or input shape.
+4. If an enabled and permitted ability is not a direct MCP tool, discover and
+   call it through the MCP Adapter dispatcher rather than guessing a tool name
+   or input shape. For WP-CLI, discover registered abilities and use the
+   authorized WordPress user context.
 
 Direct MCP tool names use hyphens while WordPress ability names use slashes.
 Treat the runtime tool or ability schema as authoritative for its inputs and
@@ -33,9 +44,17 @@ outputs.
   data are not protected by post revisions. Newer versions may expose separate global history; discover and verify that capability rather than assuming it exists. Keep a separate recoverable backup
   for global writes.
 
-If the required ability is unavailable, fall back to the Builder UI, supported
-imports or public APIs, and finally the guarded direct-persistence workflow in
-`validation-and-safety.md`.
+If an ability is unsupported by the active version or its transport is
+unavailable, use an independently authorized Builder UI or supported public
+API/import workflow where equivalent. Direct persistence remains a last resort
+under `validation-and-safety.md` and requires explicit authorization for that
+route. If an ability is administrator-disabled or permission-denied, stop the
+restricted operation and report the blocker; do not retry it via the dispatcher,
+WP-CLI, PHP, UI, or direct storage to evade the restriction.
+
+When an applicable official skill provides a specialized quality gate, reuse
+valid verification evidence while retaining the checks in
+`validation-and-safety.md`. Report any checks that cannot be performed.
 
 ## Security boundaries
 

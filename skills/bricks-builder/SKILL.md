@@ -9,6 +9,17 @@ Treat the bundled Academy corpus as the public documentation layer, the hand-wri
 
 Never edit the Bricks parent theme. Put custom code in an active child theme or plugin.
 
+## Optional integration with official Bricks Skills
+
+This skill is self-contained; the official Bricks Skills package is not required.
+
+- Use the bundled Academy corpus and development references for documentation and implementation guidance.
+- When relevant official skills are discoverable by the current agent, load only those needed for the task. Prefer their specialized workflows when compatible with the active Bricks version; retain this skill's evidence and safety rules.
+- Reuse discovery and verification results for the same target and unchanged runtime context. Refresh them when needed.
+- If official skills are absent, inaccessible, or incompatible, continue with this skill's bundled guidance.
+- Skill availability does not imply runtime tool availability or permission. For site operations, follow `references/development/ai-abilities.md` when using Abilities, and respect project rules and authorized site permissions.
+- Do not automatically install, download, update, or scan for official skills. Never bypass disabled abilities or permission restrictions.
+
 ## Route the task
 
 ### Documentation lookup

@@ -46,6 +46,16 @@ Academy corpus 與 index 是同步生成物。Development references 則刻意�
 - 在具有獲授權連線時，透過權限感知的 discovery、preview、apply 與驗證流程使用 Bricks 2.4+ AI Abilities。
 - 在 Builder 與 frontend 驗證變更。
 
+## 與官方 Bricks Skills 的關係
+
+此 Skill 維持獨立、local-first 的定位，不需要安裝[官方 Bricks Skills 套件](https://github.com/codeerhq/bricks-skills)。
+
+- 可獨立進行 Academy 文件查詢、開發指引，並在具備必要工具時使用獲授權的 Bricks Abilities 工作流程。
+- 若 Agent 同時具備官方 Skills，只按需載入與任務相關、且與實際 Bricks 版本相容的專項指引；仍以本地 corpus 與 development references 作為知識層。
+- 官方 Skills 是選用的工作流程指引；兩套 Skills 本身都不授予網站權限，也不提供 MCP 連線。未安裝官方 Skills 不影響獨立使用。
+
+兩套 Skills 可共存，並各自維護。此 Skill 不會自動安裝或更新官方套件。
+
 ## 目前 Academy 快照
 
 - `849` 篇同步文件

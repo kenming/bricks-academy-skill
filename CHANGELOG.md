@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+
+- Defined optional interoperability with official Bricks Skills while preserving standalone operation, local-first knowledge lookup, and independent maintenance.
+- Clarified capability-aware Abilities routing, runtime version checks, safe fallback boundaries, and reuse of verification results.
+- Documented the relationship with official Bricks Skills in both English and Traditional Chinese READMEs.
+
 ## v1.1.6 - 2026-11-29
 
 ### Changed

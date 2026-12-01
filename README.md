@@ -46,6 +46,16 @@ The Academy corpus and index are generated synchronization products. Development
 - Use Bricks 2.4+ AI Abilities through permission-aware discovery, preview, apply, and verification workflows when an authorized connection is available.
 - Validate changes in the Builder and on the frontend.
 
+## Relationship to official Bricks Skills
+
+This skill is independent and local-first. It does not require the [official Bricks Skills package](https://github.com/codeerhq/bricks-skills).
+
+- Use it on its own for Academy lookup, development guidance, and authorized Bricks Abilities workflows when the necessary tools are available.
+- If official skills are also available to the agent, load only relevant, version-compatible skills for specialized workflows. Keep the local corpus and development references as the knowledge layer.
+- Official skills provide optional workflow guidance; neither package grants site permissions or supplies an MCP connection by itself. Missing official skills do not prevent standalone use.
+
+The two packages can coexist and be maintained independently. This skill does not install or update the official package automatically.
+
 ## Current Academy snapshot
 
 - `849` synchronized documentation pages
